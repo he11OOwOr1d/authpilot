@@ -1,0 +1,2103 @@
+[
+ {
+  "doc_id": "ref_000",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Danielle Johnson",
+   "dob": "1942-03-30",
+   "member_id": "CVH433218196",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Daniel Doyle",
+   "provider_npi": "1001338908",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Completed 9 weeks of physical therapy without meaningful improvement. Exam shows decreased grip strength and arm paresthesias. Social history: nonsmoker, occasional alcohol use. Requesting neck MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_001",
+  "noise": "light",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Jennifer Miles",
+   "dob": "1972-03-16",
+   "member_id": "NWM594078161",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Jerry Ramirez",
+   "provider_npi": "1849593102",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Completed 7 weeks of physical therapy without meaningful improvement. Positive Spurling test with radiating arm numbness. No known drug allergies. Requesting neck MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_002",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Michael Cooper",
+   "dob": "1974-01-15",
+   "member_id": "CVH915594284",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Andrew Stevens",
+   "provider_npi": "1347955274",
+   "cpt_code": "70553",
+   "icd10_codes": [
+    "R51.9",
+    "G40.909"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Left-sided facial droop on exam. No prior head imaging has been performed. Patient is alert and oriented, in no acute distress. Requesting brain MRI with contrast.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_003",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Kendra Galloway",
+   "dob": "1973-05-29",
+   "member_id": "ACM203771070",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Sharon James",
+   "provider_npi": "1449641046",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12",
+    "M54.2"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Completed 3 weeks of physical therapy without meaningful improvement. Exam shows decreased grip strength and arm paresthesias. Vitals stable. BP 128/82, HR 74. Requesting cervical MRI scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_004",
+  "noise": "light",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Steven Nelson",
+   "dob": "1970-03-01",
+   "member_id": "ACM493059660",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Melissa Robinson",
+   "provider_npi": "1186487694",
+   "cpt_code": "95810",
+   "icd10_codes": [
+    "G47.33",
+    "G47.10"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Home sleep test was inconclusive. Social history: nonsmoker, occasional alcohol use. Requesting sleep study.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_005",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Diana Foster",
+   "dob": "1987-08-20",
+   "member_id": "NWM517446004",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Judy Baker",
+   "provider_npi": "1521289912",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.2",
+    "M54.12"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Diminished biceps reflex and dermatomal numbness in C6 distribution. 4 weeks of physical therapy have failed to relieve symptoms. Vitals stable. BP 128/82, HR 74. Requesting neck MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_006",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Christopher Williams",
+   "dob": "1948-02-12",
+   "member_id": "NWM290759659",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Mark Conner",
+   "provider_npi": "1992012371",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "R10.9",
+    "K57.92"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Leukocytosis on CBC. Current medications reviewed and reconciled. Requesting CT abdomen pelvis.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_007",
+  "noise": "light",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Daniel Graham",
+   "dob": "1948-05-02",
+   "member_id": "NWM937591922",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Troy Liu",
+   "provider_npi": "1671317539",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M54.50",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. PT plan of care attached with measurable goals. No known drug allergies. Requesting physical therapy.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_008",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Stephanie Nielsen",
+   "dob": "1988-03-20",
+   "member_id": "ACM917369078",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Linda Burns",
+   "provider_npi": "1947672006",
+   "cpt_code": "70553",
+   "icd10_codes": [
+    "G40.909"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Worst headache of life with papilledema. Patient is alert and oriented, in no acute distress. Requesting brain MRI with contrast.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_009",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "David Alvarez",
+   "dob": "1950-10-11",
+   "member_id": "CVH282193868",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Deborah Brennan",
+   "provider_npi": "1278472646",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Weight-bearing knee radiographs on file from last month. Completed 10 weeks of rest, bracing and physical therapy without meaningful improvement. Knee locks during walking after twisting injury. Social history: nonsmoker, occasional alcohol use. Requesting knee scan.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_010",
+  "noise": "light",
+  "layout": 0,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Caleb Smith",
+   "dob": "1948-06-23",
+   "member_id": "NWM234435849",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Leah Smith",
+   "provider_npi": "1811846512",
+   "cpt_code": "70553",
+   "icd10_codes": [
+    "G40.909"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Head CT performed in ED was unremarkable. Past medical history notable for hypertension and hyperlipidemia. Requesting MRI of the brain.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_011",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Barbara Sanchez",
+   "dob": "1945-03-21",
+   "member_id": "NWM348195435",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Jason Davis",
+   "provider_npi": "1110269390",
+   "cpt_code": "95810",
+   "icd10_codes": [
+    "G47.10",
+    "G47.33"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Home sleep test was inconclusive. Current medications reviewed and reconciled. Requesting sleep study.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_012",
+  "noise": "clean",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Shane Henderson",
+   "dob": "1990-02-24",
+   "member_id": "NWM606993994",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "David Leblanc",
+   "provider_npi": "1510683828",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.2"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Patient reports persistent symptoms despite 7 weeks of physical therapy. Diminished biceps reflex and dermatomal numbness in C6 distribution. Current medications reviewed and reconciled. Requesting MRI of the neck.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_013",
+  "noise": "light",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Jason Morales",
+   "dob": "1962-01-08",
+   "member_id": "ACM630569562",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "James Galloway",
+   "provider_npi": "1509694125",
+   "cpt_code": "72148",
+   "icd10_codes": [
+    "M54.16"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Patient reports persistent symptoms despite 10 weeks of physical therapy and NSAIDs. Recent lumbar spine x-ray on file. History of metastatic prostate cancer with new back pain. Past medical history notable for hypertension and hyperlipidemia. Requesting lower back MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_014",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Jill Brown",
+   "dob": "1957-03-28",
+   "member_id": "CVH684143446",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Anthony Woods",
+   "provider_npi": "1228074906",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M54.50",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. PT plan of care attached with measurable goals. Past medical history notable for hypertension and hyperlipidemia. Requesting PT sessions.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_015",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Brooke Harvey",
+   "dob": "1996-06-25",
+   "member_id": "CVH857602731",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Kevin Mills",
+   "provider_npi": "1603502455",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.26"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Patient reports persistent symptoms despite 11 weeks of physical therapy and epidural steroid injection. MRI shows L5-S1 disc extrusion compressing the S1 nerve root. No known drug allergies. Requesting back surgery.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_016",
+  "noise": "light",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Christine Hart",
+   "dob": "1997-01-11",
+   "member_id": "CVH564686676",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Joshua Wagner",
+   "provider_npi": "1469142842",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "R10.9"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Creatinine 0.9 checked this week. WBC elevated at 15.2. Patient is alert and oriented, in no acute distress. Requesting abdominal CT scan.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_017",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Elizabeth Spencer",
+   "dob": "1970-03-02",
+   "member_id": "CVH685022080",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Ashley Humphrey",
+   "provider_npi": "1538479274",
+   "cpt_code": "78815",
+   "icd10_codes": [
+    "C34.90",
+    "C18.9"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Spiculated 1.4 cm nodule on chest CT. Results will determine surgical candidacy. Past medical history notable for hypertension and hyperlipidemia. Requesting PET/CT scan.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_018",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Tracy Whitehead",
+   "dob": "1989-10-23",
+   "member_id": "NWM897435408",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Anna Henderson",
+   "provider_npi": "1584204956",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M54.50",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Social history: nonsmoker, occasional alcohol use. Requesting PT sessions.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_019",
+  "noise": "light",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Sierra Vazquez",
+   "dob": "1946-11-01",
+   "member_id": "CVH453924133",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Andrew Wood",
+   "provider_npi": "1733264083",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.26"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. MRI shows L5-S1 disc extrusion compressing the S1 nerve root. Completed 8 weeks of physical therapy and epidural steroid injection without meaningful improvement. Patient is alert and oriented, in no acute distress. Requesting back surgery.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_020",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Sara Young",
+   "dob": "1994-01-12",
+   "member_id": "CVH598148805",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Robert Thompson",
+   "provider_npi": "1951556749",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.26",
+    "M51.16"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Completed 8 weeks of physical therapy and epidural steroid injection without meaningful improvement. L4-5 herniation on MRI consistent with exam findings. Current medications reviewed and reconciled. Requesting lumbar discectomy.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_021",
+  "noise": "clean",
+  "layout": 2,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "James Sellers",
+   "dob": "1954-12-19",
+   "member_id": "ACM151108809",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Robert Savage",
+   "provider_npi": "1895066599",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Completed 6 weeks of physical therapy without meaningful improvement. Vitals stable. BP 128/82, HR 74. Requesting MRI of the neck.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_022",
+  "noise": "light",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Sheila Wilson",
+   "dob": "1941-01-03",
+   "member_id": "CVH689217447",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Cassandra Estes",
+   "provider_npi": "1074952247",
+   "cpt_code": "29881",
+   "icd10_codes": [
+    "M23.221",
+    "S83.241A"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Meniscal tear confirmed on knee MRI. Completed 8 weeks of physical therapy without meaningful improvement. Past medical history notable for hypertension and hyperlipidemia. Requesting arthroscopic knee surgery.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_023",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Bradley Graham",
+   "dob": "1981-12-18",
+   "member_id": "NWM429331756",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Renee Mcdaniel",
+   "provider_npi": "1136311598",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "S83.241A",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Weight-bearing knee radiographs on file from last month. Patient reports persistent symptoms despite 4 weeks of rest, bracing and physical therapy. Social history: nonsmoker, occasional alcohol use. Requesting MRI of the knee.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_024",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Heidi Spencer",
+   "dob": "1983-09-04",
+   "member_id": "CVH849860054",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Maurice Gray",
+   "provider_npi": "1251886895",
+   "cpt_code": "70553",
+   "icd10_codes": [
+    "G40.909"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Left-sided facial droop on exam. Past medical history notable for hypertension and hyperlipidemia. Requesting MRI of the brain.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_025",
+  "noise": "light",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Scott Lowe",
+   "dob": "1994-05-22",
+   "member_id": "ACM181498350",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Rebecca Moyer",
+   "provider_npi": "1265287908",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "I50.9",
+    "R01.1"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. New systolic murmur on exam. Patient is alert and oriented, in no acute distress. Requesting cardiac echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_026",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "John Alvarez",
+   "dob": "1941-12-16",
+   "member_id": "CVH243181009",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Angel Perry",
+   "provider_npi": "1825334364",
+   "cpt_code": "72148",
+   "icd10_codes": [
+    "M51.26",
+    "M54.16"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Patient reports persistent symptoms despite 7 weeks of physical therapy and NSAIDs. Lumbar x-rays done last month. Past medical history notable for hypertension and hyperlipidemia. Requesting lumbar MRI scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_027",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Brent Wright",
+   "dob": "1976-07-20",
+   "member_id": "NWM841860539",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Joyce Solis",
+   "provider_npi": "1009058482",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Patient reports persistent symptoms despite 6 weeks of rest, bracing and physical therapy. Weight-bearing knee radiographs on file from last month. No known drug allergies. Requesting MRI of the knee.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_028",
+  "noise": "light",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Karen Larsen",
+   "dob": "1989-08-02",
+   "member_id": "ACM025437316",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Richard Washington",
+   "provider_npi": "1769875141",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "I50.9",
+    "R01.1"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. New systolic murmur on exam. Patient is alert and oriented, in no acute distress. Requesting echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_029",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Patrick Hernandez",
+   "dob": "1988-07-21",
+   "member_id": "ACM127784016",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Jason Rivera",
+   "provider_npi": "1889727487",
+   "cpt_code": "70553",
+   "icd10_codes": [
+    "G40.909",
+    "R51.9"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. New-onset generalized seizure last week. Past medical history notable for hypertension and hyperlipidemia. Requesting head MRI.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_030",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Karen Castaneda",
+   "dob": "1949-03-08",
+   "member_id": "CVH484423422",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jennifer Adkins",
+   "provider_npi": "1389367008",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.26"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Completed 10 weeks of physical therapy and epidural steroid injection without meaningful improvement. No known drug allergies. Requesting lumbar discectomy.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_031",
+  "noise": "light",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Tina Ferguson",
+   "dob": "1963-03-01",
+   "member_id": "CVH731468257",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Leslie Alvarado",
+   "provider_npi": "1065632006",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "K57.92"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. EGFR 85 on labs from 10 days ago. Rebound tenderness in the left lower quadrant. Past medical history notable for hypertension and hyperlipidemia. Requesting CAT scan of the belly.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_032",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Kathleen Gray",
+   "dob": "1950-07-18",
+   "member_id": "ACM892341119",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Sandra King",
+   "provider_npi": "1629928429",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "R10.9",
+    "K57.92"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Leukocytosis on CBC. Vitals stable. BP 128/82, HR 74. Requesting CT abdomen pelvis.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_033",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Christine Allen",
+   "dob": "1989-10-06",
+   "member_id": "ACM826960269",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Brian Gould",
+   "provider_npi": "1763667239",
+   "cpt_code": "27447",
+   "icd10_codes": [
+    "M17.0",
+    "M17.11"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. BMI 31.2. Bone-on-bone medial compartment on standing films. Patient reports persistent symptoms despite 7 weeks of NSAIDs, injections and physical therapy. Social history: nonsmoker, occasional alcohol use. Requesting knee replacement.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_034",
+  "noise": "light",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Barbara Odonnell",
+   "dob": "1940-04-09",
+   "member_id": "CVH201365488",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Todd Gonzalez",
+   "provider_npi": "1359159633",
+   "cpt_code": "95810",
+   "icd10_codes": [
+    "G47.10"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Epworth score of 14 with witnessed apneas. No known drug allergies. Requesting in-lab sleep study.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_035",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "William Peterson",
+   "dob": "1947-01-26",
+   "member_id": "CVH611137692",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Samantha Garcia",
+   "provider_npi": "1390349052",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "R01.1",
+    "I50.9"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. New systolic murmur on exam. Current medications reviewed and reconciled. Requesting echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_036",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Margaret Vargas",
+   "dob": "1988-02-04",
+   "member_id": "NWM758857692",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "David Michael",
+   "provider_npi": "1718544004",
+   "cpt_code": "78815",
+   "icd10_codes": [
+    "C34.90"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Results will determine surgical candidacy. Past medical history notable for hypertension and hyperlipidemia. Requesting PET scan for cancer staging.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_037",
+  "noise": "light",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Jason Salinas",
+   "dob": "1984-02-21",
+   "member_id": "NWM385292605",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Spencer Haynes",
+   "provider_npi": "1610974291",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.2"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. 6 weeks of physical therapy have failed to relieve symptoms. Diminished biceps reflex and dermatomal numbness in C6 distribution. Current medications reviewed and reconciled. Requesting MRI of the neck.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_038",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Laura Davis",
+   "dob": "1971-05-23",
+   "member_id": "NWM853987945",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Michael Torres",
+   "provider_npi": "1687807754",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Completed 4 weeks of rest, bracing and physical therapy without meaningful improvement. Knee locks during walking after twisting injury. Weight-bearing knee radiographs on file from last month. Vitals stable. BP 128/82, HR 74. Requesting knee MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_039",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Leslie Newton",
+   "dob": "1941-12-25",
+   "member_id": "ACM025996727",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Melissa Lee",
+   "provider_npi": "1292911033",
+   "cpt_code": "72148",
+   "icd10_codes": [
+    "M54.50",
+    "M54.16"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Patient reports persistent symptoms despite 6 weeks of physical therapy and NSAIDs. L-spine radiographs obtained 3 weeks ago. Vitals stable. BP 128/82, HR 74. Requesting MRI of the low back.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_040",
+  "noise": "light",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Alexis Ferguson",
+   "dob": "1986-06-09",
+   "member_id": "CVH070717851",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "William Tran",
+   "provider_npi": "1414061717",
+   "cpt_code": "70553",
+   "icd10_codes": [
+    "R51.9",
+    "G40.909"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. No prior head imaging has been performed. Worst headache of life with papilledema. Current medications reviewed and reconciled. Requesting head MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_041",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Johnny Hensley",
+   "dob": "1992-06-11",
+   "member_id": "CVH162334418",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Austin Vasquez",
+   "provider_npi": "1255346334",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.16"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Completed 11 weeks of physical therapy and epidural steroid injection without meaningful improvement. No known drug allergies. Requesting microdiscectomy.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_042",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Jeremiah Mills",
+   "dob": "1991-02-28",
+   "member_id": "CVH190491687",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jeremy Dalton",
+   "provider_npi": "1805834698",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "R10.9"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Rebound tenderness in the left lower quadrant. Creatinine 0.9 checked this week. Vitals stable. BP 128/82, HR 74. Requesting abdominal CT scan.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_043",
+  "noise": "light",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Charles Smith",
+   "dob": "1994-08-19",
+   "member_id": "NWM999872802",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Kirk Carter",
+   "provider_npi": "1512960133",
+   "cpt_code": "78815",
+   "icd10_codes": [
+    "C18.9"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Biopsy confirmed adenocarcinoma. Past medical history notable for hypertension and hyperlipidemia. Requesting PET/CT scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_044",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Deborah Kerr",
+   "dob": "1971-02-16",
+   "member_id": "ACM317239570",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Andrea Martin",
+   "provider_npi": "1164407250",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M54.50"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. PT plan of care attached with measurable goals. Current medications reviewed and reconciled. Requesting PT sessions.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_045",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Samuel George",
+   "dob": "1996-02-04",
+   "member_id": "CVH995393394",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Morgan Munoz",
+   "provider_npi": "1658504208",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "R01.1",
+    "I50.9"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. New systolic murmur on exam. Social history: nonsmoker, occasional alcohol use. Requesting echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_046",
+  "noise": "light",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Sabrina White",
+   "dob": "1989-05-08",
+   "member_id": "CVH137036054",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Madison Vasquez",
+   "provider_npi": "1463566335",
+   "cpt_code": "27447",
+   "icd10_codes": [
+    "M17.0",
+    "M17.11"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Completed 11 weeks of NSAIDs, injections and physical therapy without meaningful improvement. Bone-on-bone medial compartment on standing films. Past medical history notable for hypertension and hyperlipidemia. Requesting knee replacement.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C3"
+  ]
+ },
+ {
+  "doc_id": "ref_047",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Benjamin Miller",
+   "dob": "1992-05-12",
+   "member_id": "NWM648399584",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Brian Barton",
+   "provider_npi": "1830040378",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Plan of care with functional goals signed. No known drug allergies. Requesting physical therapy.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_048",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "James Dunn",
+   "dob": "1975-11-27",
+   "member_id": "CVH507863664",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jessica Wolfe",
+   "provider_npi": "1940193489",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "S83.241A",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Standing knee x-rays obtained two weeks ago. Patient is alert and oriented, in no acute distress. Requesting knee scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_049",
+  "noise": "light",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Victoria Durham",
+   "dob": "1978-01-30",
+   "member_id": "CVH735239505",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Bruce Collier",
+   "provider_npi": "1953393257",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "R01.1"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Dyspnea on exertion with leg edema. Current medications reviewed and reconciled. Requesting heart ultrasound.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_050",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Sandra Romero",
+   "dob": "1967-10-20",
+   "member_id": "ACM655743817",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Sharon Hill",
+   "provider_npi": "1842197638",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.26"
+   ]
+  },
+  "clinical_note": "No known drug allergies. L4-5 herniation on MRI consistent with exam findings. Patient reports persistent symptoms despite 3 weeks of physical therapy and epidural steroid injection. Patient is alert and oriented, in no acute distress. Requesting lumbar discectomy.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_051",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Todd Cook",
+   "dob": "1961-02-17",
+   "member_id": "CVH658044301",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jamie Cantu",
+   "provider_npi": "1765454529",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "M25.561",
+    "S83.241A"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Weight-bearing knee radiographs on file from last month. No known drug allergies. Requesting knee MRI.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_052",
+  "noise": "light",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Tyler Johnson",
+   "dob": "1976-06-20",
+   "member_id": "CVH278291692",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Leslie Kane",
+   "provider_npi": "1840790483",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M54.50"
+   ]
+  },
+  "clinical_note": "No known drug allergies. PT plan of care attached with measurable goals. Patient is alert and oriented, in no acute distress. Requesting rehab exercises.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_053",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Debra Christian",
+   "dob": "1949-09-22",
+   "member_id": "CVH377868414",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Shannon James",
+   "provider_npi": "1830234096",
+   "cpt_code": "29881",
+   "icd10_codes": [
+    "M23.221"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Completed 12 weeks of physical therapy without meaningful improvement. Current medications reviewed and reconciled. Requesting meniscus surgery.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_054",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Tiffany Hodges",
+   "dob": "1990-08-09",
+   "member_id": "ACM511974321",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Ashlee Jackson",
+   "provider_npi": "1314614706",
+   "cpt_code": "27447",
+   "icd10_codes": [
+    "M17.11",
+    "M17.0"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. X-rays show Kellgren-Lawrence grade 4 changes. Patient reports persistent symptoms despite 10 weeks of NSAIDs, injections and physical therapy. BMI 36 with nutrition counseling completed. Vitals stable. BP 128/82, HR 74. Requesting total knee.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_055",
+  "noise": "light",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Erin White",
+   "dob": "1992-01-14",
+   "member_id": "CVH687853127",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Leon Reyes",
+   "provider_npi": "1439246731",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "I50.9"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Dyspnea on exertion with leg edema. Social history: nonsmoker, occasional alcohol use. Requesting heart ultrasound.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_056",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Scott Reed",
+   "dob": "1997-07-04",
+   "member_id": "CVH488051447",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Margaret Coleman",
+   "provider_npi": "1529538229",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "I50.9"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Dyspnea on exertion with leg edema. Past medical history notable for hypertension and hyperlipidemia. Requesting cardiac echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_057",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Andrew Greer",
+   "dob": "1963-10-17",
+   "member_id": "NWM359221111",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Adam Grimes",
+   "provider_npi": "1169982182",
+   "cpt_code": "95810",
+   "icd10_codes": [
+    "G47.33",
+    "G47.10"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. ESS 16, partner reports loud snoring and gasping. Current medications reviewed and reconciled. Requesting overnight sleep test.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_058",
+  "noise": "light",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Rebecca Lucas",
+   "dob": "1995-10-11",
+   "member_id": "ACM660460138",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Jeremiah Riley",
+   "provider_npi": "1855939207",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "S83.241A",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Weight-bearing knee radiographs on file from last month. Completed 7 weeks of rest, bracing and physical therapy without meaningful improvement. Patient is alert and oriented, in no acute distress. Requesting MRI of the knee.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_059",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Jonathan Summers",
+   "dob": "1996-01-26",
+   "member_id": "ACM204639543",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Paul Morgan",
+   "provider_npi": "1976906812",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "K57.92",
+    "R10.9"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. EGFR 85 on labs from 10 days ago. WBC elevated at 15.2. Vitals stable. BP 128/82, HR 74. Requesting CT abdomen pelvis.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_060",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "David Richardson",
+   "dob": "1990-03-27",
+   "member_id": "CVH426927692",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Deborah James",
+   "provider_npi": "1587938261",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M25.561",
+    "M54.50"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Plan of care with functional goals signed. Current medications reviewed and reconciled. Requesting physical therapy.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_061",
+  "noise": "light",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Darryl Williams",
+   "dob": "1954-10-28",
+   "member_id": "ACM237894514",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Zachary Wilson",
+   "provider_npi": "1438469953",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12",
+    "M54.2"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Positive Spurling test with radiating arm numbness. Social history: nonsmoker, occasional alcohol use. Requesting cervical MRI scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_062",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Christina Crosby",
+   "dob": "1993-10-01",
+   "member_id": "NWM118223239",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Michael Robinson",
+   "provider_npi": "1839937079",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.16",
+    "M51.26"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Patient reports persistent symptoms despite 6 weeks of physical therapy and epidural steroid injection. Past medical history notable for hypertension and hyperlipidemia. Requesting back surgery.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_063",
+  "noise": "clean",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Christopher Lewis",
+   "dob": "1988-05-13",
+   "member_id": "CVH036386161",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Tricia Williams",
+   "provider_npi": "1564516338",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.16",
+    "M51.26"
+   ]
+  },
+  "clinical_note": "No known drug allergies. MRI shows L5-S1 disc extrusion compressing the S1 nerve root. Vitals stable. BP 128/82, HR 74. Requesting lumbar discectomy.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_064",
+  "noise": "light",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Kristina Carlson",
+   "dob": "1981-02-15",
+   "member_id": "ACM331713949",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "William Huerta",
+   "provider_npi": "1798256297",
+   "cpt_code": "63030",
+   "icd10_codes": [
+    "M51.16"
+   ]
+  },
+  "clinical_note": "No known drug allergies. 9 weeks of physical therapy and epidural steroid injection have failed to relieve symptoms. L4-5 herniation on MRI consistent with exam findings. Patient is alert and oriented, in no acute distress. Requesting lumbar discectomy.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_065",
+  "noise": "heavy",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Brian Harmon",
+   "dob": "1963-01-26",
+   "member_id": "CVH365432128",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Nichole Alvarez",
+   "provider_npi": "1275959249",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Patient reports persistent symptoms despite 9 weeks of physical therapy. Positive Spurling test with radiating arm numbness. Patient is alert and oriented, in no acute distress. Requesting neck MRI.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_066",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Melanie Simmons",
+   "dob": "1964-08-21",
+   "member_id": "NWM180605352",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Micheal Wallace",
+   "provider_npi": "1759367240",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.2"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. 5 weeks of physical therapy have failed to relieve symptoms. Patient is alert and oriented, in no acute distress. Requesting MRI of the neck.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_067",
+  "noise": "light",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Kenneth Wagner",
+   "dob": "1946-05-04",
+   "member_id": "NWM508844229",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Ricky Wilson",
+   "provider_npi": "1630001182",
+   "cpt_code": "78815",
+   "icd10_codes": [
+    "C18.9",
+    "C34.90"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. Biopsy confirmed adenocarcinoma. PET requested for initial staging prior to treatment planning. No known drug allergies. Requesting PET/CT scan.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_068",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Larry Edwards",
+   "dob": "1983-04-28",
+   "member_id": "CVH437603724",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Troy Mcdaniel",
+   "provider_npi": "1805711870",
+   "cpt_code": "29881",
+   "icd10_codes": [
+    "S83.241A"
+   ]
+  },
+  "clinical_note": "No known drug allergies. Patient reports persistent symptoms despite 11 weeks of physical therapy. MRI shows complex tear of the posterior horn medial meniscus. Social history: nonsmoker, occasional alcohol use. Requesting knee scope.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_069",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Mark Martinez",
+   "dob": "1966-03-12",
+   "member_id": "ACM950022768",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Maurice Christensen",
+   "provider_npi": "1602757605",
+   "cpt_code": "74177",
+   "icd10_codes": [
+    "R10.9"
+   ]
+  },
+  "clinical_note": "No known drug allergies. EGFR 85 on labs from 10 days ago. Social history: nonsmoker, occasional alcohol use. Requesting abdominal CT scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_070",
+  "noise": "light",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Michael Farmer",
+   "dob": "1953-04-16",
+   "member_id": "CVH455107337",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Renee Bruce",
+   "provider_npi": "1590540963",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Weight-bearing knee radiographs on file from last month. Social history: nonsmoker, occasional alcohol use. Requesting knee scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_071",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Ashley Morales",
+   "dob": "1985-12-02",
+   "member_id": "NWM073961747",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Mark Johnson",
+   "provider_npi": "1477408722",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "I50.9",
+    "R01.1"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. New systolic murmur on exam. Current medications reviewed and reconciled. Requesting heart ultrasound.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_072",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Karen Williams",
+   "dob": "1995-06-09",
+   "member_id": "CVH927300807",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jeremy Coleman",
+   "provider_npi": "1696897853",
+   "cpt_code": "29881",
+   "icd10_codes": [
+    "M23.221"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Meniscal tear confirmed on knee MRI. Patient reports persistent symptoms despite 12 weeks of physical therapy. Past medical history notable for hypertension and hyperlipidemia. Requesting arthroscopic knee surgery.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_073",
+  "noise": "light",
+  "layout": 2,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Jeffrey Joyce",
+   "dob": "1985-07-23",
+   "member_id": "ACM940107859",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Dan Dougherty",
+   "provider_npi": "1624779603",
+   "cpt_code": "29881",
+   "icd10_codes": [
+    "M23.221"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Meniscal tear confirmed on knee MRI. 7 weeks of physical therapy have failed to relieve symptoms. Displaced bucket-handle tear with locked knee. Social history: nonsmoker, occasional alcohol use. Requesting meniscus surgery.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_074",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Vincent Whitaker",
+   "dob": "1977-02-09",
+   "member_id": "CVH502862981",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Andrea Hensley",
+   "provider_npi": "1443549815",
+   "cpt_code": "29881",
+   "icd10_codes": [
+    "M23.221",
+    "S83.241A"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Completed 10 weeks of physical therapy without meaningful improvement. Current medications reviewed and reconciled. Requesting arthroscopic knee surgery.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_075",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Andrew Nguyen",
+   "dob": "1973-07-12",
+   "member_id": "ACM926408659",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Lisa Collier",
+   "provider_npi": "1779050008",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M54.50",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. PT plan of care attached with measurable goals. Vitals stable. BP 128/82, HR 74. Requesting rehab exercises.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_076",
+  "noise": "light",
+  "layout": 0,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Mason Jackson",
+   "dob": "1955-02-16",
+   "member_id": "CVH441959386",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Ashley Hicks",
+   "provider_npi": "1992697999",
+   "cpt_code": "78815",
+   "icd10_codes": [
+    "C18.9",
+    "C34.90"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Results will determine surgical candidacy. Past medical history notable for hypertension and hyperlipidemia. Requesting PET scan for cancer staging.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_077",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Gregory Mejia",
+   "dob": "1947-04-10",
+   "member_id": "NWM745627579",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Paul Wolf",
+   "provider_npi": "1593069481",
+   "cpt_code": "72148",
+   "icd10_codes": [
+    "M51.26"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Patient reports persistent symptoms despite 6 weeks of physical therapy and NSAIDs. No known drug allergies. Requesting lumbar MRI scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_078",
+  "noise": "clean",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Michael Jones",
+   "dob": "1948-05-04",
+   "member_id": "ACM349889636",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Andrew Wood",
+   "provider_npi": "1700573524",
+   "cpt_code": "78815",
+   "icd10_codes": [
+    "C18.9",
+    "C34.90"
+   ]
+  },
+  "clinical_note": "Vitals stable. BP 128/82, HR 74. Spiculated 1.4 cm nodule on chest CT. No known drug allergies. Requesting PET CT.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_079",
+  "noise": "light",
+  "layout": 2,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Regina Armstrong",
+   "dob": "1966-04-20",
+   "member_id": "ACM918342240",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Larry Mason",
+   "provider_npi": "1155237070",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "I50.9"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. New systolic murmur on exam. Vitals stable. BP 128/82, HR 74. Requesting cardiac echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_080",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Erik Watson",
+   "dob": "1976-11-21",
+   "member_id": "CVH928153248",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jason Morgan",
+   "provider_npi": "1448158893",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. PT plan of care attached with measurable goals. Patient is alert and oriented, in no acute distress. Requesting physical therapy.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_081",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Brandi Thomas",
+   "dob": "1956-08-10",
+   "member_id": "ACM654496954",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Walter Hale",
+   "provider_npi": "1865086601",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "R01.1",
+    "I50.9"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. New systolic murmur on exam. Social history: nonsmoker, occasional alcohol use. Requesting cardiac echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_082",
+  "noise": "light",
+  "layout": 1,
+  "payer": "NWM",
+  "fields": {
+   "patient_name": "Michael Cox",
+   "dob": "1994-09-13",
+   "member_id": "NWM548150419",
+   "payer_name": "Northwind Mutual",
+   "provider_name": "Daniel Meza",
+   "provider_npi": "1863077842",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.12"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. 4 weeks of physical therapy have failed to relieve symptoms. No known drug allergies. Requesting neck MRI.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_083",
+  "noise": "heavy",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "David Bennett",
+   "dob": "1995-12-19",
+   "member_id": "CVH052595162",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Ronald Wise",
+   "provider_npi": "1790815934",
+   "cpt_code": "93306",
+   "icd10_codes": [
+    "R01.1"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Dyspnea on exertion with leg edema. Patient is alert and oriented, in no acute distress. Requesting echo.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_084",
+  "noise": "clean",
+  "layout": 0,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Kyle Stokes",
+   "dob": "1966-01-03",
+   "member_id": "ACM853528087",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Russell Richardson",
+   "provider_npi": "1802605216",
+   "cpt_code": "72141",
+   "icd10_codes": [
+    "M54.2",
+    "M54.12"
+   ]
+  },
+  "clinical_note": "Past medical history notable for hypertension and hyperlipidemia. Exam shows decreased grip strength and arm paresthesias. Completed 5 weeks of physical therapy without meaningful improvement. No known drug allergies. Requesting cervical MRI scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C1"
+  ]
+ },
+ {
+  "doc_id": "ref_085",
+  "noise": "light",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Danielle Sawyer",
+   "dob": "1988-08-07",
+   "member_id": "CVH007972951",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Ashley Singleton",
+   "provider_npi": "1977981665",
+   "cpt_code": "95810",
+   "icd10_codes": [
+    "G47.10"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. ESS 16, partner reports loud snoring and gasping. Vitals stable. BP 128/82, HR 74. Requesting overnight sleep test.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_086",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Robert Sanders",
+   "dob": "1954-09-23",
+   "member_id": "ACM196379443",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "James Miller",
+   "provider_npi": "1688703648",
+   "cpt_code": "72148",
+   "icd10_codes": [
+    "M51.26",
+    "M54.50"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. 10 weeks of physical therapy and NSAIDs have failed to relieve symptoms. Recent lumbar spine x-ray on file. Patient is alert and oriented, in no acute distress. Requesting MRI of the low back.",
+  "pa_required": true,
+  "decision": "MEETS_CRITERIA",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_087",
+  "noise": "clean",
+  "layout": 2,
+  "payer": "ACME",
+  "fields": {
+   "patient_name": "Adam Miller",
+   "dob": "1988-07-04",
+   "member_id": "ACM538675177",
+   "payer_name": "Acme Health Plan",
+   "provider_name": "Ruben Dunn",
+   "provider_npi": "1098473345",
+   "cpt_code": "73721",
+   "icd10_codes": [
+    "S83.241A",
+    "M25.561"
+   ]
+  },
+  "clinical_note": "Current medications reviewed and reconciled. Completed 10 weeks of rest, bracing and physical therapy without meaningful improvement. Vitals stable. BP 128/82, HR 74. Requesting knee scan.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ },
+ {
+  "doc_id": "ref_088",
+  "noise": "light",
+  "layout": 2,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "Mary Porter",
+   "dob": "1942-07-24",
+   "member_id": "CVH876598390",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Lynn Andrews",
+   "provider_npi": "1638751697",
+   "cpt_code": "97110",
+   "icd10_codes": [
+    "M25.561",
+    "M54.50"
+   ]
+  },
+  "clinical_note": "Patient is alert and oriented, in no acute distress. PT plan of care attached with measurable goals. Vitals stable. BP 128/82, HR 74. Requesting rehab exercises.",
+  "pa_required": false,
+  "decision": "NO_PA_REQUIRED",
+  "missing": []
+ },
+ {
+  "doc_id": "ref_089",
+  "noise": "heavy",
+  "layout": 1,
+  "payer": "CVH",
+  "fields": {
+   "patient_name": "William Mcneil",
+   "dob": "1967-03-14",
+   "member_id": "CVH332188024",
+   "payer_name": "Cedar Valley Health",
+   "provider_name": "Jeanette Harrison",
+   "provider_npi": "1766174365",
+   "cpt_code": "95810",
+   "icd10_codes": [
+    "G47.10"
+   ]
+  },
+  "clinical_note": "Social history: nonsmoker, occasional alcohol use. Epworth score of 14 with witnessed apneas. Past medical history notable for hypertension and hyperlipidemia. Requesting in-lab sleep study.",
+  "pa_required": true,
+  "decision": "MISSING_DOCUMENTATION",
+  "missing": [
+   "C2"
+  ]
+ }
+]

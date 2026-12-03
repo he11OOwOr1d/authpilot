@@ -1,0 +1,2406 @@
+{
+ "suite": "extraction",
+ "time": "20261203-210403",
+ "git": "nogit",
+ "tag": "",
+ "results": {
+  "rules": {
+   "macro_f1": 0.7373106764853654,
+   "doc_exact_match": 0.12222222222222222,
+   "exact_by_noise": {
+    "clean": 0.26666666666666666,
+    "light": 0.1,
+    "heavy": 0.0
+   },
+   "fields": {
+    "patient_name": {
+     "precision": 0.7976190476190477,
+     "recall": 0.7444444444444445,
+     "f1": 0.7701149425287357
+    },
+    "dob": {
+     "precision": 0.367816091954023,
+     "recall": 0.35555555555555557,
+     "f1": 0.3615819209039548
+    },
+    "member_id": {
+     "precision": 0.7375,
+     "recall": 0.6555555555555556,
+     "f1": 0.6941176470588235
+    },
+    "payer_name": {
+     "precision": 0.9166666666666666,
+     "recall": 0.8555555555555555,
+     "f1": 0.8850574712643678
+    },
+    "provider_name": {
+     "precision": 0.9193548387096774,
+     "recall": 0.6333333333333333,
+     "f1": 0.7499999999999999
+    },
+    "provider_npi": {
+     "precision": 1.0,
+     "recall": 0.7777777777777778,
+     "f1": 0.8750000000000001
+    },
+    "cpt_code": {
+     "precision": 0.9642857142857143,
+     "recall": 0.9,
+     "f1": 0.9310344827586207
+    },
+    "icd10_codes": {
+     "precision": 0.8918918918918919,
+     "recall": 0.4888888888888889,
+     "f1": 0.631578947368421
+    }
+   },
+   "flag_precision": 1.0,
+   "flag_recall": 0.6835443037974683,
+   "cost_usd": 0.0,
+   "latency_s_per_doc": 0.0001378668679131402,
+   "llm_errors": 0,
+   "refusals": 0,
+   "per_doc": [
+    {
+     "doc_id": "ref_000",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_001",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "payer_name"
+     ]
+    },
+    {
+     "doc_id": "ref_002",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_003",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_004",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_005",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_006",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "member_id"
+     ]
+    },
+    {
+     "doc_id": "ref_007",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_008",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "payer_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_009",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_010",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "patient_name",
+      "member_id"
+     ]
+    },
+    {
+     "doc_id": "ref_011",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_012",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_013",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_014",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_015",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_016",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_017",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_018",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_019",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_020",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_021",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_022",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_023",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_024",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_025",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "payer_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_026",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "cpt_format"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_027",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_028",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_029",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_030",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_031",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "payer_name"
+     ]
+    },
+    {
+     "doc_id": "ref_032",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "payer_name",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_033",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_034",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_035",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_036",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_037",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_038",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_039",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_040",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_041",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "cpt_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_042",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_043",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "npi_checksum"
+     ],
+     "wrong_fields": [
+      "provider_npi"
+     ]
+    },
+    {
+     "doc_id": "ref_044",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "dob",
+      "payer_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_045",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_046",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_047",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_048",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_049",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_050",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "payer_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_051",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_052",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_053",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "cpt_format",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_054",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "member_id"
+     ]
+    },
+    {
+     "doc_id": "ref_055",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_056",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "cpt_format",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_057",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_058",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_059",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_060",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_061",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_062",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "cpt_format"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_063",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_064",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_065",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "cpt_format",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_066",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_067",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_068",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_069",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_070",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_071",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_072",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_073",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_074",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "icd_missing",
+      "dob_format",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_075",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_076",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_077",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_078",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_079",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_080",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_081",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_082",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_083",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_084",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_085",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_086",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id"
+     ]
+    },
+    {
+     "doc_id": "ref_087",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_088",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_089",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name"
+     ]
+    }
+   ]
+  },
+  "rules_repair": {
+   "macro_f1": 0.8483156517812193,
+   "doc_exact_match": 0.36666666666666664,
+   "exact_by_noise": {
+    "clean": 0.7,
+    "light": 0.36666666666666664,
+    "heavy": 0.03333333333333333
+   },
+   "fields": {
+    "patient_name": {
+     "precision": 0.8333333333333334,
+     "recall": 0.7777777777777778,
+     "f1": 0.8045977011494253
+    },
+    "dob": {
+     "precision": 0.8045977011494253,
+     "recall": 0.7777777777777778,
+     "f1": 0.7909604519774011
+    },
+    "member_id": {
+     "precision": 1.0,
+     "recall": 0.8888888888888888,
+     "f1": 0.9411764705882353
+    },
+    "payer_name": {
+     "precision": 1.0,
+     "recall": 0.9333333333333333,
+     "f1": 0.9655172413793104
+    },
+    "provider_name": {
+     "precision": 0.9516129032258065,
+     "recall": 0.6555555555555556,
+     "f1": 0.7763157894736842
+    },
+    "provider_npi": {
+     "precision": 1.0,
+     "recall": 0.7777777777777778,
+     "f1": 0.8750000000000001
+    },
+    "cpt_code": {
+     "precision": 0.9642857142857143,
+     "recall": 0.9,
+     "f1": 0.9310344827586207
+    },
+    "icd10_codes": {
+     "precision": 1.0,
+     "recall": 0.5407407407407407,
+     "f1": 0.7019230769230769
+    }
+   },
+   "flag_precision": 1.0,
+   "flag_recall": 0.9473684210526315,
+   "cost_usd": 0.0,
+   "latency_s_per_doc": 0.00010306570265028212,
+   "llm_errors": 0,
+   "refusals": 0,
+   "per_doc": [
+    {
+     "doc_id": "ref_000",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_001",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_002",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_003",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_004",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_005",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "payer_name",
+      "provider_name",
+      "provider_npi"
+     ]
+    },
+    {
+     "doc_id": "ref_006",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_007",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_008",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_009",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_010",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_011",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_012",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_013",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_014",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_015",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_016",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_017",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_018",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_019",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_020",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_021",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_022",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_023",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_024",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_025",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_026",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "cpt_format"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_027",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_028",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_029",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_030",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_031",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_032",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "payer_name",
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_033",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_034",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_035",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_036",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_037",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_038",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_039",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_040",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_041",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "cpt_format"
+     ],
+     "wrong_fields": [
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_042",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_043",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "npi_checksum"
+     ],
+     "wrong_fields": [
+      "provider_npi"
+     ]
+    },
+    {
+     "doc_id": "ref_044",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "payer_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_045",
+     "noise": "clean",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_046",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_047",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_048",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_049",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_050",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "member_id",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_051",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_052",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_053",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "cpt_format",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_054",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_055",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_056",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "cpt_format",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_057",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_058",
+     "noise": "light",
+     "layout": 1,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_059",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob"
+     ]
+    },
+    {
+     "doc_id": "ref_060",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_061",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_062",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "cpt_format"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_063",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_064",
+     "noise": "light",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_065",
+     "noise": "heavy",
+     "layout": 0,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "cpt_format",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_npi",
+      "cpt_code",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_066",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_067",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_068",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing"
+     ],
+     "wrong_fields": [
+      "member_id",
+      "cpt_code"
+     ]
+    },
+    {
+     "doc_id": "ref_069",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_070",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_071",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_072",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_073",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_074",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing",
+      "npi_checksum",
+      "icd_missing",
+      "dob_format",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "dob",
+      "member_id",
+      "payer_name",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_075",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_076",
+     "noise": "light",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_077",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_078",
+     "noise": "clean",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_079",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing"
+     ],
+     "wrong_fields": [
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_080",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "icd_missing",
+      "payer_unknown"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "payer_name",
+      "provider_name",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_081",
+     "noise": "clean",
+     "layout": 0,
+     "exact": false,
+     "issues": [],
+     "wrong_fields": [
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_082",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_083",
+     "noise": "heavy",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_084",
+     "noise": "clean",
+     "layout": 0,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_085",
+     "noise": "light",
+     "layout": 1,
+     "exact": true,
+     "issues": [],
+     "wrong_fields": []
+    },
+    {
+     "doc_id": "ref_086",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "member_id_missing"
+     ],
+     "wrong_fields": [
+      "member_id"
+     ]
+    },
+    {
+     "doc_id": "ref_087",
+     "noise": "clean",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_088",
+     "noise": "light",
+     "layout": 2,
+     "exact": false,
+     "issues": [
+      "npi_checksum",
+      "icd_missing",
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "dob",
+      "provider_name",
+      "provider_npi",
+      "icd10_codes"
+     ]
+    },
+    {
+     "doc_id": "ref_089",
+     "noise": "heavy",
+     "layout": 1,
+     "exact": false,
+     "issues": [
+      "dob_format"
+     ],
+     "wrong_fields": [
+      "patient_name",
+      "dob",
+      "provider_name"
+     ]
+    }
+   ]
+  }
+ }
+}

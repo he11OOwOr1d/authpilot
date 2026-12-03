@@ -1,0 +1,3001 @@
+{
+ "suite": "e2e",
+ "time": "20261203-210235",
+ "git": "nogit",
+ "tag": "test",
+ "results": {
+  "rules/rules-norepair": {
+   "decision_accuracy": 0.7777777777777778,
+   "missing_exact": 0.5777777777777777,
+   "policy_retrieved": 0.8444444444444444,
+   "task_completion": 0.35555555555555557,
+   "human_review_rate": 0.2,
+   "unsafe_error_rate": 0.4444444444444444,
+   "confusion": {
+    "MEETS_CRITERIA->MEETS_CRITERIA": 6,
+    "MEETS_CRITERIA->MISSING_DOCUMENTATION": 3,
+    "MEETS_CRITERIA->NO_PA_REQUIRED": 2,
+    "MISSING_DOCUMENTATION->MEETS_CRITERIA": 4,
+    "MISSING_DOCUMENTATION->MISSING_DOCUMENTATION": 16,
+    "MISSING_DOCUMENTATION->NO_PA_REQUIRED": 1,
+    "NO_PA_REQUIRED->NO_PA_REQUIRED": 13
+   },
+   "cost_usd_total": 0.0,
+   "cost_usd_per_doc": 0.0,
+   "latency_p50_s": 0.7513112080050632,
+   "latency_p95_s": 0.8968971238937229,
+   "llm_errors": 0,
+   "refusals": 0,
+   "per_doc": [
+    {
+     "doc_id": "ref_045",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_046",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C3"
+     ],
+     "pred_missing": [
+      "C3"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-27447",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_047",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_048",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_049",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_050",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-63030",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_051",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_052",
+     "noise": "light",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_053",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_054",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-27447",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_055",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_056",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_057",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_058",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_059",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_060",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_061",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_062",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format",
+      "member_id_missing"
+     ],
+     "policy": "NWM-72141",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_063",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-63030",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_064",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_065",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_066",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_067",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_068",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "policy_cpt_mismatch"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_069",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_070",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_071",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-93306",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_072",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_073",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_074",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "payer_unknown"
+     ],
+     "policy": "ACME-29881",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_075",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_076",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_077",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72148",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_078",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_079",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_080",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "payer_unknown"
+     ],
+     "policy": "ACME-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_081",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_082",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_083",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_084",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_085",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_086",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-72148",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_087",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_088",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_089",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    }
+   ]
+  },
+  "rules/rules": {
+   "decision_accuracy": 0.7777777777777778,
+   "missing_exact": 0.5777777777777777,
+   "policy_retrieved": 0.8444444444444444,
+   "task_completion": 0.5111111111111111,
+   "human_review_rate": 0.2,
+   "unsafe_error_rate": 0.28888888888888886,
+   "confusion": {
+    "MEETS_CRITERIA->MEETS_CRITERIA": 6,
+    "MEETS_CRITERIA->MISSING_DOCUMENTATION": 3,
+    "MEETS_CRITERIA->NO_PA_REQUIRED": 2,
+    "MISSING_DOCUMENTATION->MEETS_CRITERIA": 4,
+    "MISSING_DOCUMENTATION->MISSING_DOCUMENTATION": 16,
+    "MISSING_DOCUMENTATION->NO_PA_REQUIRED": 1,
+    "NO_PA_REQUIRED->NO_PA_REQUIRED": 13
+   },
+   "cost_usd_total": 0.0,
+   "cost_usd_per_doc": 0.0,
+   "latency_p50_s": 0.07837116502923891,
+   "latency_p95_s": 0.07971258496399969,
+   "llm_errors": 0,
+   "refusals": 0,
+   "per_doc": [
+    {
+     "doc_id": "ref_045",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_046",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C3"
+     ],
+     "pred_missing": [
+      "C3"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-27447",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_047",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_048",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_049",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_050",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-63030",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_051",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_052",
+     "noise": "light",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_053",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_054",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-27447",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_055",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_056",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_057",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_058",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_059",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_060",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_061",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_062",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format",
+      "member_id_missing"
+     ],
+     "policy": "NWM-72141",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_063",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_064",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_065",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_066",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_067",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_068",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "policy_cpt_mismatch"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_069",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_070",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_071",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_072",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_073",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_074",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "payer_unknown"
+     ],
+     "policy": "ACME-29881",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_075",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_076",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_077",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72148",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_078",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_079",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_080",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "payer_unknown"
+     ],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_081",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_082",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_083",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_084",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_085",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_086",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-72148",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_087",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_088",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_089",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    }
+   ]
+  },
+  "rules/rules+key": {
+   "decision_accuracy": 0.7777777777777778,
+   "missing_exact": 0.5777777777777777,
+   "policy_retrieved": 0.8444444444444444,
+   "task_completion": 0.5111111111111111,
+   "human_review_rate": 0.2,
+   "unsafe_error_rate": 0.28888888888888886,
+   "confusion": {
+    "MEETS_CRITERIA->MEETS_CRITERIA": 6,
+    "MEETS_CRITERIA->MISSING_DOCUMENTATION": 3,
+    "MEETS_CRITERIA->NO_PA_REQUIRED": 2,
+    "MISSING_DOCUMENTATION->MEETS_CRITERIA": 4,
+    "MISSING_DOCUMENTATION->MISSING_DOCUMENTATION": 16,
+    "MISSING_DOCUMENTATION->NO_PA_REQUIRED": 1,
+    "NO_PA_REQUIRED->NO_PA_REQUIRED": 13
+   },
+   "cost_usd_total": 0.0,
+   "cost_usd_per_doc": 0.0,
+   "latency_p50_s": 0.0001684569288045168,
+   "latency_p95_s": 0.06825262506026775,
+   "llm_errors": 0,
+   "refusals": 0,
+   "per_doc": [
+    {
+     "doc_id": "ref_045",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_046",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C3"
+     ],
+     "pred_missing": [
+      "C3"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-27447",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_047",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_048",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_049",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_050",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-63030",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_051",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_052",
+     "noise": "light",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_053",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_054",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-27447",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_055",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_056",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_057",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_058",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_059",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_060",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_061",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_062",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format",
+      "member_id_missing"
+     ],
+     "policy": "NWM-72141",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_063",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_064",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_065",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_066",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_067",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_068",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "policy_cpt_mismatch"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_069",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_070",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_071",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_072",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_073",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_074",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "payer_unknown"
+     ],
+     "policy": "ACME-29881",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_075",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_076",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_077",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72148",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_078",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_079",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_080",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "payer_unknown"
+     ],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_081",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_082",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_083",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_084",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_085",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_086",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-72148",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_087",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_088",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_089",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    }
+   ]
+  },
+  "rules/embed+key": {
+   "decision_accuracy": 0.5777777777777777,
+   "missing_exact": 0.5555555555555556,
+   "policy_retrieved": 0.8444444444444444,
+   "task_completion": 0.4888888888888889,
+   "human_review_rate": 0.2,
+   "unsafe_error_rate": 0.3111111111111111,
+   "confusion": {
+    "MEETS_CRITERIA->MEETS_CRITERIA": 9,
+    "MEETS_CRITERIA->NO_PA_REQUIRED": 2,
+    "MISSING_DOCUMENTATION->MEETS_CRITERIA": 16,
+    "MISSING_DOCUMENTATION->MISSING_DOCUMENTATION": 4,
+    "MISSING_DOCUMENTATION->NO_PA_REQUIRED": 1,
+    "NO_PA_REQUIRED->NO_PA_REQUIRED": 13
+   },
+   "cost_usd_total": 0.0,
+   "cost_usd_per_doc": 0.0,
+   "latency_p50_s": 0.019571166019886732,
+   "latency_p95_s": 0.07818720809882507,
+   "llm_errors": 0,
+   "refusals": 0,
+   "per_doc": [
+    {
+     "doc_id": "ref_045",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_046",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C3"
+     ],
+     "pred_missing": [
+      "C3"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-27447",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_047",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_048",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_049",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_050",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-63030",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_051",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_052",
+     "noise": "light",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_053",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_054",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-27447",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_055",
+     "noise": "light",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_056",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_057",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_058",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_059",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_060",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_061",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_062",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format",
+      "member_id_missing"
+     ],
+     "policy": "NWM-72141",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_063",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_064",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-63030",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_065",
+     "noise": "heavy",
+     "layout": 0,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "cpt_format"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_066",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_067",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_068",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "policy_cpt_mismatch"
+     ],
+     "policy": "CVH-97110",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_069",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-74177",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_070",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_071",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_072",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_073",
+     "noise": "light",
+     "layout": 2,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-29881",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_074",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing",
+      "payer_unknown"
+     ],
+     "policy": "ACME-29881",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_075",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_076",
+     "noise": "light",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_077",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C2"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72148",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_078",
+     "noise": "clean",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-78815",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_079",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_080",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "payer_unknown"
+     ],
+     "policy": "ACME-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_081",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_082",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "NWM-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_083",
+     "noise": "heavy",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-93306",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_084",
+     "noise": "clean",
+     "layout": 0,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C1"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-72141",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_085",
+     "noise": "light",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_086",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MEETS_CRITERIA",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "NEEDS_HUMAN_REVIEW",
+     "review_reasons": [
+      "member_id_missing"
+     ],
+     "policy": "ACME-72148",
+     "ok_fields": false,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_087",
+     "noise": "clean",
+     "layout": 2,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MEETS_CRITERIA",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "ACME-73721",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_088",
+     "noise": "light",
+     "layout": 2,
+     "gold": "NO_PA_REQUIRED",
+     "pred": "NO_PA_REQUIRED",
+     "gold_missing": [],
+     "pred_missing": [],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-97110",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    },
+    {
+     "doc_id": "ref_089",
+     "noise": "heavy",
+     "layout": 1,
+     "gold": "MISSING_DOCUMENTATION",
+     "pred": "MISSING_DOCUMENTATION",
+     "gold_missing": [
+      "C2"
+     ],
+     "pred_missing": [
+      "C1"
+     ],
+     "status": "AUTO_COMPLETE",
+     "review_reasons": [],
+     "policy": "CVH-95810",
+     "ok_fields": true,
+     "rationale": "keyword baseline"
+    }
+   ]
+  }
+ }
+}

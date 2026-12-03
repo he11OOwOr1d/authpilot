@@ -1,0 +1,1010 @@
+[
+ {
+  "qid": "q000",
+  "query": "is pre-approval needed for 72148 with Acme Health Plan",
+  "policy": "ACME-72148",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q001",
+  "query": "when will Acme Health Plan approve a lumbar MRI scan",
+  "policy": "ACME-72148",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q002",
+  "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+  "policy": "ACME-72148",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q003",
+  "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+  "policy": "ACME-72148",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q004",
+  "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+  "policy": "ACME-72141",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q005",
+  "query": "Acme Health Plan medical necessity criteria for neck MRI",
+  "policy": "ACME-72141",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q006",
+  "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+  "policy": "ACME-72141",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q007",
+  "query": "Acme Health Plan neck MRI denial reasons exclusions",
+  "policy": "ACME-72141",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q008",
+  "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+  "policy": "ACME-73721",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q009",
+  "query": "when will Acme Health Plan approve a knee MRI",
+  "policy": "ACME-73721",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q010",
+  "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+  "policy": "ACME-73721",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q011",
+  "query": "when is a knee scan not medically necessary under Acme Health Plan",
+  "policy": "ACME-73721",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q012",
+  "query": "is pre-approval needed for 70553 with Acme Health Plan",
+  "policy": "ACME-70553",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q013",
+  "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+  "policy": "ACME-70553",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q014",
+  "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+  "policy": "ACME-70553",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q015",
+  "query": "Acme Health Plan brain MRI with contrast denial reasons exclusions",
+  "policy": "ACME-70553",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q016",
+  "query": "Does Acme Health Plan require prior authorization for CPT 74177?",
+  "policy": "ACME-74177",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q017",
+  "query": "when will Acme Health Plan approve a CAT scan of the belly",
+  "policy": "ACME-74177",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q018",
+  "query": "what paperwork does Acme Health Plan need before approving a CT abdomen pelvis",
+  "policy": "ACME-74177",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q019",
+  "query": "when is a abdominal CT scan not medically necessary under Acme Health Plan",
+  "policy": "ACME-74177",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q020",
+  "query": "Does Acme Health Plan require prior authorization for CPT 78815?",
+  "policy": "ACME-78815",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q021",
+  "query": "Acme Health Plan medical necessity criteria for PET CT",
+  "policy": "ACME-78815",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q022",
+  "query": "what paperwork does Acme Health Plan need before approving a PET CT",
+  "policy": "ACME-78815",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q023",
+  "query": "when is a PET scan for cancer staging not medically necessary under Acme Health Plan",
+  "policy": "ACME-78815",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q024",
+  "query": "is pre-approval needed for 29881 with Acme Health Plan",
+  "policy": "ACME-29881",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q025",
+  "query": "when will Acme Health Plan approve a meniscus surgery",
+  "policy": "ACME-29881",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q026",
+  "query": "Acme Health Plan arthroscopic knee surgery required documents for authorization",
+  "policy": "ACME-29881",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q027",
+  "query": "Acme Health Plan knee scope denial reasons exclusions",
+  "policy": "ACME-29881",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q028",
+  "query": "Does Acme Health Plan require prior authorization for CPT 27447?",
+  "policy": "ACME-27447",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q029",
+  "query": "Acme Health Plan medical necessity criteria for knee replacement",
+  "policy": "ACME-27447",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q030",
+  "query": "Acme Health Plan TKA surgery required documents for authorization",
+  "policy": "ACME-27447",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q031",
+  "query": "Acme Health Plan total knee denial reasons exclusions",
+  "policy": "ACME-27447",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q032",
+  "query": "is pre-approval needed for 63030 with Acme Health Plan",
+  "policy": "ACME-63030",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q033",
+  "query": "Acme Health Plan medical necessity criteria for back surgery",
+  "policy": "ACME-63030",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q034",
+  "query": "Acme Health Plan back surgery required documents for authorization",
+  "policy": "ACME-63030",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q035",
+  "query": "Acme Health Plan back surgery denial reasons exclusions",
+  "policy": "ACME-63030",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q036",
+  "query": "is pre-approval needed for 95810 with Acme Health Plan",
+  "policy": "ACME-95810",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q037",
+  "query": "Acme Health Plan medical necessity criteria for in-lab sleep study",
+  "policy": "ACME-95810",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q038",
+  "query": "what paperwork does Acme Health Plan need before approving a in-lab sleep study",
+  "policy": "ACME-95810",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q039",
+  "query": "Acme Health Plan overnight sleep test denial reasons exclusions",
+  "policy": "ACME-95810",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q040",
+  "query": "is pre-approval needed for 97110 with Acme Health Plan",
+  "policy": "ACME-97110",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q041",
+  "query": "when will Acme Health Plan approve a rehab exercises",
+  "policy": "ACME-97110",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q042",
+  "query": "Acme Health Plan physical therapy required documents for authorization",
+  "policy": "ACME-97110",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q043",
+  "query": "when is a PT sessions not medically necessary under Acme Health Plan",
+  "policy": "ACME-97110",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q044",
+  "query": "is pre-approval needed for 93306 with Acme Health Plan",
+  "policy": "ACME-93306",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q045",
+  "query": "Acme Health Plan medical necessity criteria for echo",
+  "policy": "ACME-93306",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q046",
+  "query": "Acme Health Plan cardiac echo required documents for authorization",
+  "policy": "ACME-93306",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q047",
+  "query": "Acme Health Plan heart ultrasound denial reasons exclusions",
+  "policy": "ACME-93306",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q048",
+  "query": "is pre-approval needed for 72148 with Northwind Mutual",
+  "policy": "NWM-72148",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q049",
+  "query": "when will Northwind Mutual approve a lower back MRI",
+  "policy": "NWM-72148",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q050",
+  "query": "Northwind Mutual MRI of the low back required documents for authorization",
+  "policy": "NWM-72148",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q051",
+  "query": "when is a lumbar MRI scan not medically necessary under Northwind Mutual",
+  "policy": "NWM-72148",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q052",
+  "query": "Does Northwind Mutual require prior authorization for CPT 72141?",
+  "policy": "NWM-72141",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q053",
+  "query": "Northwind Mutual medical necessity criteria for neck MRI",
+  "policy": "NWM-72141",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q054",
+  "query": "Northwind Mutual neck MRI required documents for authorization",
+  "policy": "NWM-72141",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q055",
+  "query": "when is a MRI of the neck not medically necessary under Northwind Mutual",
+  "policy": "NWM-72141",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q056",
+  "query": "is pre-approval needed for 73721 with Northwind Mutual",
+  "policy": "NWM-73721",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q057",
+  "query": "Northwind Mutual medical necessity criteria for knee MRI",
+  "policy": "NWM-73721",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q058",
+  "query": "Northwind Mutual MRI of the knee required documents for authorization",
+  "policy": "NWM-73721",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q059",
+  "query": "Northwind Mutual knee MRI denial reasons exclusions",
+  "policy": "NWM-73721",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q060",
+  "query": "is pre-approval needed for 70553 with Northwind Mutual",
+  "policy": "NWM-70553",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q061",
+  "query": "when will Northwind Mutual approve a MRI of the brain",
+  "policy": "NWM-70553",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q062",
+  "query": "Northwind Mutual head MRI required documents for authorization",
+  "policy": "NWM-70553",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q063",
+  "query": "Northwind Mutual brain MRI with contrast denial reasons exclusions",
+  "policy": "NWM-70553",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q064",
+  "query": "Does Northwind Mutual require prior authorization for CPT 74177?",
+  "policy": "NWM-74177",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q065",
+  "query": "Northwind Mutual medical necessity criteria for CT abdomen pelvis",
+  "policy": "NWM-74177",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q066",
+  "query": "what paperwork does Northwind Mutual need before approving a CAT scan of the belly",
+  "policy": "NWM-74177",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q067",
+  "query": "when is a CT abdomen pelvis not medically necessary under Northwind Mutual",
+  "policy": "NWM-74177",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q068",
+  "query": "is pre-approval needed for 78815 with Northwind Mutual",
+  "policy": "NWM-78815",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q069",
+  "query": "Northwind Mutual medical necessity criteria for PET scan for cancer staging",
+  "policy": "NWM-78815",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q070",
+  "query": "Northwind Mutual PET/CT scan required documents for authorization",
+  "policy": "NWM-78815",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q071",
+  "query": "when is a PET scan for cancer staging not medically necessary under Northwind Mutual",
+  "policy": "NWM-78815",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q072",
+  "query": "is pre-approval needed for 29881 with Northwind Mutual",
+  "policy": "NWM-29881",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q073",
+  "query": "when will Northwind Mutual approve a knee scope",
+  "policy": "NWM-29881",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q074",
+  "query": "what paperwork does Northwind Mutual need before approving a arthroscopic knee surgery",
+  "policy": "NWM-29881",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q075",
+  "query": "Northwind Mutual arthroscopic knee surgery denial reasons exclusions",
+  "policy": "NWM-29881",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q076",
+  "query": "is pre-approval needed for 27447 with Northwind Mutual",
+  "policy": "NWM-27447",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q077",
+  "query": "Northwind Mutual medical necessity criteria for total knee",
+  "policy": "NWM-27447",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q078",
+  "query": "Northwind Mutual knee replacement required documents for authorization",
+  "policy": "NWM-27447",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q079",
+  "query": "when is a knee replacement not medically necessary under Northwind Mutual",
+  "policy": "NWM-27447",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q080",
+  "query": "Does Northwind Mutual require prior authorization for CPT 63030?",
+  "policy": "NWM-63030",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q081",
+  "query": "Northwind Mutual medical necessity criteria for back surgery",
+  "policy": "NWM-63030",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q082",
+  "query": "Northwind Mutual microdiscectomy required documents for authorization",
+  "policy": "NWM-63030",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q083",
+  "query": "when is a back surgery not medically necessary under Northwind Mutual",
+  "policy": "NWM-63030",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q084",
+  "query": "Does Northwind Mutual require prior authorization for CPT 95810?",
+  "policy": "NWM-95810",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q085",
+  "query": "Northwind Mutual medical necessity criteria for in-lab sleep study",
+  "policy": "NWM-95810",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q086",
+  "query": "what paperwork does Northwind Mutual need before approving a overnight sleep test",
+  "policy": "NWM-95810",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q087",
+  "query": "when is a sleep study not medically necessary under Northwind Mutual",
+  "policy": "NWM-95810",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q088",
+  "query": "Does Northwind Mutual require prior authorization for CPT 97110?",
+  "policy": "NWM-97110",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q089",
+  "query": "when will Northwind Mutual approve a physical therapy",
+  "policy": "NWM-97110",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q090",
+  "query": "Northwind Mutual PT sessions required documents for authorization",
+  "policy": "NWM-97110",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q091",
+  "query": "Northwind Mutual PT sessions denial reasons exclusions",
+  "policy": "NWM-97110",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q092",
+  "query": "Does Northwind Mutual require prior authorization for CPT 93306?",
+  "policy": "NWM-93306",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q093",
+  "query": "when will Northwind Mutual approve a heart ultrasound",
+  "policy": "NWM-93306",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q094",
+  "query": "Northwind Mutual heart ultrasound required documents for authorization",
+  "policy": "NWM-93306",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q095",
+  "query": "Northwind Mutual echo denial reasons exclusions",
+  "policy": "NWM-93306",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q096",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 72148?",
+  "policy": "CVH-72148",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q097",
+  "query": "when will Cedar Valley Health approve a lumbar MRI scan",
+  "policy": "CVH-72148",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q098",
+  "query": "Cedar Valley Health MRI of the low back required documents for authorization",
+  "policy": "CVH-72148",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q099",
+  "query": "when is a lumbar MRI scan not medically necessary under Cedar Valley Health",
+  "policy": "CVH-72148",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q100",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 72141?",
+  "policy": "CVH-72141",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q101",
+  "query": "when will Cedar Valley Health approve a neck MRI",
+  "policy": "CVH-72141",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q102",
+  "query": "what paperwork does Cedar Valley Health need before approving a cervical MRI scan",
+  "policy": "CVH-72141",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q103",
+  "query": "Cedar Valley Health cervical MRI scan denial reasons exclusions",
+  "policy": "CVH-72141",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q104",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 73721?",
+  "policy": "CVH-73721",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q105",
+  "query": "when will Cedar Valley Health approve a knee scan",
+  "policy": "CVH-73721",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q106",
+  "query": "Cedar Valley Health knee MRI required documents for authorization",
+  "policy": "CVH-73721",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q107",
+  "query": "Cedar Valley Health knee MRI denial reasons exclusions",
+  "policy": "CVH-73721",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q108",
+  "query": "is pre-approval needed for 70553 with Cedar Valley Health",
+  "policy": "CVH-70553",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q109",
+  "query": "Cedar Valley Health medical necessity criteria for MRI of the brain",
+  "policy": "CVH-70553",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q110",
+  "query": "what paperwork does Cedar Valley Health need before approving a brain MRI with contrast",
+  "policy": "CVH-70553",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q111",
+  "query": "Cedar Valley Health MRI of the brain denial reasons exclusions",
+  "policy": "CVH-70553",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q112",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 74177?",
+  "policy": "CVH-74177",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q113",
+  "query": "when will Cedar Valley Health approve a abdominal CT scan",
+  "policy": "CVH-74177",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q114",
+  "query": "what paperwork does Cedar Valley Health need before approving a CT abdomen pelvis",
+  "policy": "CVH-74177",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q115",
+  "query": "Cedar Valley Health abdominal CT scan denial reasons exclusions",
+  "policy": "CVH-74177",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q116",
+  "query": "is pre-approval needed for 78815 with Cedar Valley Health",
+  "policy": "CVH-78815",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q117",
+  "query": "when will Cedar Valley Health approve a PET scan for cancer staging",
+  "policy": "CVH-78815",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q118",
+  "query": "Cedar Valley Health PET scan for cancer staging required documents for authorization",
+  "policy": "CVH-78815",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q119",
+  "query": "when is a PET/CT scan not medically necessary under Cedar Valley Health",
+  "policy": "CVH-78815",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q120",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 29881?",
+  "policy": "CVH-29881",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q121",
+  "query": "when will Cedar Valley Health approve a knee scope",
+  "policy": "CVH-29881",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q122",
+  "query": "Cedar Valley Health knee scope required documents for authorization",
+  "policy": "CVH-29881",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q123",
+  "query": "Cedar Valley Health meniscus surgery denial reasons exclusions",
+  "policy": "CVH-29881",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q124",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 27447?",
+  "policy": "CVH-27447",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q125",
+  "query": "when will Cedar Valley Health approve a TKA surgery",
+  "policy": "CVH-27447",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q126",
+  "query": "what paperwork does Cedar Valley Health need before approving a TKA surgery",
+  "policy": "CVH-27447",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q127",
+  "query": "when is a total knee not medically necessary under Cedar Valley Health",
+  "policy": "CVH-27447",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q128",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 63030?",
+  "policy": "CVH-63030",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q129",
+  "query": "Cedar Valley Health medical necessity criteria for lumbar discectomy",
+  "policy": "CVH-63030",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q130",
+  "query": "Cedar Valley Health back surgery required documents for authorization",
+  "policy": "CVH-63030",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q131",
+  "query": "Cedar Valley Health lumbar discectomy denial reasons exclusions",
+  "policy": "CVH-63030",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q132",
+  "query": "is pre-approval needed for 95810 with Cedar Valley Health",
+  "policy": "CVH-95810",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q133",
+  "query": "Cedar Valley Health medical necessity criteria for in-lab sleep study",
+  "policy": "CVH-95810",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q134",
+  "query": "what paperwork does Cedar Valley Health need before approving a sleep study",
+  "policy": "CVH-95810",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q135",
+  "query": "when is a sleep study not medically necessary under Cedar Valley Health",
+  "policy": "CVH-95810",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q136",
+  "query": "Does Cedar Valley Health require prior authorization for CPT 97110?",
+  "policy": "CVH-97110",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q137",
+  "query": "when will Cedar Valley Health approve a rehab exercises",
+  "policy": "CVH-97110",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q138",
+  "query": "what paperwork does Cedar Valley Health need before approving a rehab exercises",
+  "policy": "CVH-97110",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q139",
+  "query": "Cedar Valley Health rehab exercises denial reasons exclusions",
+  "policy": "CVH-97110",
+  "section": "Exclusions",
+  "type": "lay"
+ },
+ {
+  "qid": "q140",
+  "query": "is pre-approval needed for 93306 with Cedar Valley Health",
+  "policy": "CVH-93306",
+  "section": "Coding",
+  "type": "code"
+ },
+ {
+  "qid": "q141",
+  "query": "Cedar Valley Health medical necessity criteria for echo",
+  "policy": "CVH-93306",
+  "section": "Coverage Criteria",
+  "type": "lay"
+ },
+ {
+  "qid": "q142",
+  "query": "what paperwork does Cedar Valley Health need before approving a cardiac echo",
+  "policy": "CVH-93306",
+  "section": "Documentation Requirements",
+  "type": "lay"
+ },
+ {
+  "qid": "q143",
+  "query": "when is a cardiac echo not medically necessary under Cedar Valley Health",
+  "policy": "CVH-93306",
+  "section": "Exclusions",
+  "type": "lay"
+ }
+]

@@ -1,0 +1,12 @@
+anthropic>=2.16
+pydantic>=2
+pymupdf
+pytesseract
+pillow
+reportlab
+faker
+rank_bm25
+sentence-transformers
+numpy
+pandas
+streamlit

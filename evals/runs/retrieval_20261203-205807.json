@@ -1,0 +1,2258 @@
+{
+ "suite": "retrieval",
+ "time": "20261203-205807",
+ "git": "nogit",
+ "tag": "",
+ "results": {
+  "fixed/bm25": {
+   "mrr": 0.021362104408415038,
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "ndcg@10": 0.19564916443320735,
+   "policy_hit@1": 0.625,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.056350627857980805,
+    "lay": 0.009699263258559784
+   },
+   "ms_per_query": 0.14298657576243082,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-63030#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    }
+   ]
+  },
+  "fixed/dense": {
+   "mrr": 0.023032225736366603,
+   "recall@1": 0.0,
+   "recall@5": 0.010416666666666666,
+   "ndcg@10": 0.25747138280136017,
+   "policy_hit@1": 0.6805555555555556,
+   "payer_confusion@1": 0.006944444444444444,
+   "mrr_by_query_type": {
+    "code": 0.025391068483173747,
+    "lay": 0.022245944820764224
+   },
+   "ms_per_query": 92.30102764235602,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-78815#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-73721#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-95810#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-78815#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-95810#Overview#0",
+      "ACME-78815#Overview#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-93306#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    }
+   ]
+  },
+  "fixed/hybrid": {
+   "mrr": 0.018779061847786046,
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "ndcg@10": 0.22803815713794476,
+   "policy_hit@1": 0.6527777777777778,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.032638514807632454,
+    "lay": 0.014159244194503913
+   },
+   "ms_per_query": 8.866270383199057,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-74177#Overview#0",
+      "ACME-73721#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-27447#Overview#0",
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    }
+   ]
+  },
+  "fixed/hybrid_rerank": {
+   "mrr": 0.01784758490205472,
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "ndcg@10": 0.23570186938112248,
+   "policy_hit@1": 0.8263888888888888,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.04058627405828128,
+    "lay": 0.010268021849979193
+   },
+   "ms_per_query": 75.01692407661014,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-78815#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-97110#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-93306#Overview#0",
+      "ACME-97110#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "CVH-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    }
+   ]
+  },
+  "fixed/hybrid_rerank+filter": {
+   "mrr": 0.03735226394620744,
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "ndcg@10": 0.23624188959991527,
+   "policy_hit@1": 0.8263888888888888,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.062494642702976035,
+    "lay": 0.028971471027284583
+   },
+   "ms_per_query": 53.028575248188446,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-78815#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-97110#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-93306#Overview#0",
+      "ACME-97110#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section/bm25": {
+   "mrr": 0.02660516068588179,
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "ndcg@10": 0.1592926989383117,
+   "policy_hit@1": 0.6041666666666666,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.06772067801479566,
+    "lay": 0.012899988242910498
+   },
+   "ms_per_query": 0.14637410640716553,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-63030#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section/dense": {
+   "mrr": 0.0568309348567669,
+   "recall@1": 0.0,
+   "recall@5": 0.08333333333333333,
+   "ndcg@10": 0.21807260786322352,
+   "policy_hit@1": 0.6805555555555556,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.009129577757028738,
+    "lay": 0.07273138722334628
+   },
+   "ms_per_query": 11.304083797666761,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-78815#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-73721#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-95810#Overview#0",
+      "ACME-78815#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-95810#Overview#0",
+      "ACME-78815#Overview#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-93306#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section/hybrid": {
+   "mrr": 0.03221905152858455,
+   "recall@1": 0.0,
+   "recall@5": 0.027777777777777776,
+   "ndcg@10": 0.18832979291618746,
+   "policy_hit@1": 0.5833333333333334,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.02853587438533259,
+    "lay": 0.03344677724300187
+   },
+   "ms_per_query": 8.617333239979214,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-95810#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-74177#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-74177#Overview#0",
+      "ACME-73721#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-27447#Overview#0",
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-93306#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section/hybrid_rerank": {
+   "mrr": 0.03539796812258758,
+   "recall@1": 0.0,
+   "recall@5": 0.006944444444444444,
+   "ndcg@10": 0.19521652451846558,
+   "policy_hit@1": 0.8333333333333334,
+   "payer_confusion@1": 0.006944444444444444,
+   "mrr_by_query_type": {
+    "code": 0.06275854456001514,
+    "lay": 0.026277775976778384
+   },
+   "ms_per_query": 60.011827283435395,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-78815#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-93306#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-93306#Overview#0",
+      "ACME-97110#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "CVH-70553#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section/hybrid_rerank+filter": {
+   "mrr": 0.06369870380045174,
+   "recall@1": 0.0,
+   "recall@5": 0.020833333333333332,
+   "ndcg@10": 0.20195496258224882,
+   "policy_hit@1": 0.8402777777777778,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.09040188206854874,
+    "lay": 0.05479764437775274
+   },
+   "ms_per_query": 59.302798575825165,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-78815#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a MRI of the low back not medically necessary under Acme Health Plan",
+     "want": "ACME-72148#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-93306#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan neck MRI denial reasons exclusions",
+     "want": "ACME-72141#Exclusions",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan brain MRI with contrast denial reasons exclusions",
+     "want": "ACME-70553#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section_ctx/bm25": {
+   "mrr": 0.4332778196748785,
+   "recall@1": 0.2708333333333333,
+   "recall@5": 0.6319444444444444,
+   "ndcg@10": 0.5320721308880602,
+   "policy_hit@1": 0.8125,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.75,
+    "lay": 0.32770375956650466
+   },
+   "ms_per_query": 0.14776488145192465,
+   "failures": [
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-63030#Overview#0",
+      "ACME-72148#Coding#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-73721#Exclusions#0",
+      "ACME-73721#Coding#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Exclusions#0",
+      "CVH-72141#Exclusions#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Exclusions#0",
+      "CVH-72141#Exclusions#0",
+      "NWM-72141#Exclusions#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "when is a knee scan not medically necessary under Acme Health Plan",
+     "want": "ACME-73721#Exclusions",
+     "got_top3": [
+      "ACME-27447#Exclusions#0",
+      "ACME-29881#Exclusions#0",
+      "ACME-73721#Exclusions#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for brain MRI with contrast",
+     "want": "ACME-70553#Coverage Criteria",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "CVH-70553#Overview#0",
+      "ACME-70553#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a head MRI",
+     "want": "ACME-70553#Documentation Requirements",
+     "got_top3": [
+      "ACME-70553#Coverage Criteria#0",
+      "CVH-70553#Coverage Criteria#0",
+      "ACME-70553#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a CAT scan of the belly",
+     "want": "ACME-74177#Coverage Criteria",
+     "got_top3": [
+      "ACME-74177#Overview#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a CT abdomen pelvis",
+     "want": "ACME-74177#Documentation Requirements",
+     "got_top3": [
+      "ACME-74177#Overview#0",
+      "ACME-74177#Coding#0",
+      "CVH-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a PET CT",
+     "want": "ACME-78815#Documentation Requirements",
+     "got_top3": [
+      "ACME-78815#Overview#0",
+      "ACME-78815#Coding#0",
+      "ACME-78815#Exclusions#0"
+     ]
+    },
+    {
+     "query": "when is a PET scan for cancer staging not medically necessary under Acme Health Plan",
+     "want": "ACME-78815#Exclusions",
+     "got_top3": [
+      "ACME-78815#Coverage Criteria#0",
+      "ACME-95810#Exclusions#0",
+      "ACME-78815#Exclusions#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a meniscus surgery",
+     "want": "ACME-29881#Coverage Criteria",
+     "got_top3": [
+      "ACME-29881#Coding#0",
+      "CVH-29881#Coding#0",
+      "ACME-73721#Coding#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan arthroscopic knee surgery required documents for authorization",
+     "want": "ACME-29881#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Exclusions#0",
+      "CVH-29881#Exclusions#0",
+      "NWM-29881#Exclusions#0"
+     ]
+    }
+   ]
+  },
+  "section_ctx/dense": {
+   "mrr": 0.5251153167819834,
+   "recall@1": 0.3888888888888889,
+   "recall@5": 0.7222222222222222,
+   "ndcg@10": 0.6077660680252661,
+   "policy_hit@1": 0.6805555555555556,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.049667616334282995,
+    "lay": 0.6835978835978835
+   },
+   "ms_per_query": 12.210152215427822,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-97110#Documentation Requirements#0",
+      "ACME-93306#Exclusions#0",
+      "ACME-93306#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-95810#Exclusions#0",
+      "ACME-95810#Coding#0",
+      "ACME-97110#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Overview#0",
+      "ACME-72141#Exclusions#0",
+      "ACME-72141#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-95810#Exclusions#0",
+      "ACME-95810#Coding#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-93306#Exclusions#0",
+      "ACME-93306#Coverage Criteria#0",
+      "ACME-97110#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan brain MRI with contrast denial reasons exclusions",
+     "want": "ACME-70553#Exclusions",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 74177?",
+     "want": "ACME-74177#Coding",
+     "got_top3": [
+      "ACME-95810#Exclusions#0",
+      "ACME-95810#Coding#0",
+      "ACME-97110#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a CAT scan of the belly",
+     "want": "ACME-74177#Coverage Criteria",
+     "got_top3": [
+      "ACME-74177#Exclusions#0",
+      "ACME-74177#Overview#0",
+      "ACME-78815#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 78815?",
+     "want": "ACME-78815#Coding",
+     "got_top3": [
+      "ACME-95810#Exclusions#0",
+      "ACME-97110#Documentation Requirements#0",
+      "ACME-95810#Coding#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 29881 with Acme Health Plan",
+     "want": "ACME-29881#Coding",
+     "got_top3": [
+      "ACME-97110#Documentation Requirements#0",
+      "ACME-27447#Coverage Criteria#0",
+      "ACME-93306#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan arthroscopic knee surgery required documents for authorization",
+     "want": "ACME-29881#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Exclusions#0",
+      "ACME-29881#Overview#0",
+      "ACME-27447#Exclusions#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan knee scope denial reasons exclusions",
+     "want": "ACME-29881#Exclusions",
+     "got_top3": [
+      "ACME-27447#Exclusions#0",
+      "ACME-27447#Coverage Criteria#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 27447?",
+     "want": "ACME-27447#Coding",
+     "got_top3": [
+      "ACME-95810#Exclusions#0",
+      "ACME-95810#Coding#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 63030 with Acme Health Plan",
+     "want": "ACME-63030#Coding",
+     "got_top3": [
+      "ACME-97110#Documentation Requirements#0",
+      "ACME-27447#Coverage Criteria#0",
+      "ACME-93306#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for back surgery",
+     "want": "ACME-63030#Coverage Criteria",
+     "got_top3": [
+      "ACME-97110#Coverage Criteria#0",
+      "ACME-27447#Exclusions#0",
+      "ACME-63030#Exclusions#0"
+     ]
+    }
+   ]
+  },
+  "section_ctx/hybrid": {
+   "mrr": 0.4021586174546701,
+   "recall@1": 0.2361111111111111,
+   "recall@5": 0.5972222222222222,
+   "ndcg@10": 0.5598590320582839,
+   "policy_hit@1": 0.7013888888888888,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.2003410170076837,
+    "lay": 0.4694311509369989
+   },
+   "ms_per_query": 8.682681454552544,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-93306#Exclusions#0",
+      "ACME-95810#Exclusions#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72148#Exclusions#0",
+      "ACME-72148#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-72148#Exclusions#0",
+      "ACME-73721#Exclusions#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 72141?",
+     "want": "ACME-72141#Coding",
+     "got_top3": [
+      "ACME-95810#Coding#0",
+      "ACME-27447#Coding#0",
+      "ACME-72141#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for neck MRI",
+     "want": "ACME-72141#Coverage Criteria",
+     "got_top3": [
+      "ACME-72141#Exclusions#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a MRI of the neck",
+     "want": "ACME-72141#Documentation Requirements",
+     "got_top3": [
+      "ACME-72141#Exclusions#0",
+      "ACME-72141#Overview#0",
+      "ACME-70553#Overview#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 73721?",
+     "want": "ACME-73721#Coding",
+     "got_top3": [
+      "ACME-95810#Coding#0",
+      "ACME-95810#Overview#0",
+      "ACME-27447#Coding#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-27447#Overview#0",
+      "ACME-73721#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a knee MRI",
+     "want": "ACME-73721#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Overview#0",
+      "ACME-73721#Exclusions#0",
+      "ACME-27447#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 70553 with Acme Health Plan",
+     "want": "ACME-70553#Coding",
+     "got_top3": [
+      "ACME-70553#Overview#0",
+      "ACME-93306#Exclusions#0",
+      "ACME-93306#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Does Acme Health Plan require prior authorization for CPT 74177?",
+     "want": "ACME-74177#Coding",
+     "got_top3": [
+      "ACME-95810#Coding#0",
+      "ACME-74177#Overview#0",
+      "ACME-27447#Coding#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a CAT scan of the belly",
+     "want": "ACME-74177#Coverage Criteria",
+     "got_top3": [
+      "ACME-74177#Overview#0",
+      "ACME-78815#Coverage Criteria#0",
+      "ACME-78815#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a CT abdomen pelvis",
+     "want": "ACME-74177#Documentation Requirements",
+     "got_top3": [
+      "ACME-74177#Overview#0",
+      "ACME-74177#Exclusions#0",
+      "ACME-74177#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a PET CT",
+     "want": "ACME-78815#Documentation Requirements",
+     "got_top3": [
+      "ACME-78815#Overview#0",
+      "ACME-78815#Exclusions#0",
+      "ACME-78815#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 29881 with Acme Health Plan",
+     "want": "ACME-29881#Coding",
+     "got_top3": [
+      "ACME-93306#Exclusions#0",
+      "ACME-97110#Coverage Criteria#0",
+      "ACME-95810#Exclusions#0"
+     ]
+    }
+   ]
+  },
+  "section_ctx/hybrid_rerank": {
+   "mrr": 0.7243799603174603,
+   "recall@1": 0.6111111111111112,
+   "recall@5": 0.8611111111111112,
+   "ndcg@10": 0.6993743123837568,
+   "policy_hit@1": 0.8541666666666666,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.7222222222222222,
+    "lay": 0.7250992063492063
+   },
+   "ms_per_query": 71.91613813241322,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72148#Documentation Requirements#0",
+      "ACME-72148#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Documentation Requirements#0",
+      "ACME-73721#Overview#0",
+      "ACME-72148#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Documentation Requirements#0",
+      "ACME-73721#Overview#0",
+      "ACME-73721#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a CAT scan of the belly",
+     "want": "ACME-74177#Coverage Criteria",
+     "got_top3": [
+      "ACME-74177#Exclusions#0",
+      "ACME-74177#Documentation Requirements#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a meniscus surgery",
+     "want": "ACME-29881#Coverage Criteria",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-29881#Overview#0",
+      "ACME-29881#Coding#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan TKA surgery required documents for authorization",
+     "want": "ACME-27447#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-93306#Documentation Requirements#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 63030 with Acme Health Plan",
+     "want": "ACME-63030#Coding",
+     "got_top3": [
+      "ACME-93306#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for back surgery",
+     "want": "ACME-63030#Coverage Criteria",
+     "got_top3": [
+      "ACME-29881#Coverage Criteria#0",
+      "ACME-63030#Exclusions#0",
+      "ACME-27447#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan back surgery required documents for authorization",
+     "want": "ACME-63030#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-97110#Coding#0",
+      "ACME-72148#Coding#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a rehab exercises",
+     "want": "ACME-97110#Coverage Criteria",
+     "got_top3": [
+      "ACME-97110#Documentation Requirements#0",
+      "ACME-97110#Overview#0",
+      "ACME-97110#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan physical therapy required documents for authorization",
+     "want": "ACME-97110#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-73721#Documentation Requirements#0",
+      "ACME-72141#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "when will Northwind Mutual approve a lower back MRI",
+     "want": "NWM-72148#Coverage Criteria",
+     "got_top3": [
+      "NWM-73721#Documentation Requirements#0",
+      "NWM-73721#Overview#0",
+      "NWM-73721#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Northwind Mutual MRI of the low back required documents for authorization",
+     "want": "NWM-72148#Documentation Requirements",
+     "got_top3": [
+      "NWM-72148#Coding#0",
+      "NWM-73721#Documentation Requirements#0",
+      "NWM-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 73721 with Northwind Mutual",
+     "want": "NWM-73721#Coding",
+     "got_top3": [
+      "NWM-73721#Overview#0",
+      "NWM-93306#Overview#0",
+      "NWM-95810#Overview#0"
+     ]
+    }
+   ]
+  },
+  "section_ctx/hybrid_rerank+filter": {
+   "mrr": 0.7346312830687831,
+   "recall@1": 0.6180555555555556,
+   "recall@5": 0.875,
+   "ndcg@10": 0.7035118440922219,
+   "policy_hit@1": 0.8541666666666666,
+   "payer_confusion@1": 0.0,
+   "mrr_by_query_type": {
+    "code": 0.7222222222222222,
+    "lay": 0.7387676366843033
+   },
+   "ms_per_query": 74.83674420250787,
+   "failures": [
+    {
+     "query": "is pre-approval needed for 72148 with Acme Health Plan",
+     "want": "ACME-72148#Coding",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72141#Overview#0",
+      "ACME-95810#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a lumbar MRI scan",
+     "want": "ACME-72148#Coverage Criteria",
+     "got_top3": [
+      "ACME-72148#Overview#0",
+      "ACME-72148#Documentation Requirements#0",
+      "ACME-72148#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "what paperwork does Acme Health Plan need before approving a lower back MRI",
+     "want": "ACME-72148#Documentation Requirements",
+     "got_top3": [
+      "ACME-73721#Documentation Requirements#0",
+      "ACME-73721#Overview#0",
+      "ACME-72148#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a knee MRI",
+     "want": "ACME-73721#Coverage Criteria",
+     "got_top3": [
+      "ACME-73721#Documentation Requirements#0",
+      "ACME-73721#Overview#0",
+      "ACME-73721#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a CAT scan of the belly",
+     "want": "ACME-74177#Coverage Criteria",
+     "got_top3": [
+      "ACME-74177#Exclusions#0",
+      "ACME-74177#Documentation Requirements#0",
+      "ACME-74177#Overview#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a meniscus surgery",
+     "want": "ACME-29881#Coverage Criteria",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-29881#Overview#0",
+      "ACME-29881#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan TKA surgery required documents for authorization",
+     "want": "ACME-27447#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-93306#Documentation Requirements#0",
+      "ACME-29881#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 63030 with Acme Health Plan",
+     "want": "ACME-63030#Coding",
+     "got_top3": [
+      "ACME-93306#Overview#0",
+      "ACME-70553#Overview#0",
+      "ACME-72148#Overview#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan medical necessity criteria for back surgery",
+     "want": "ACME-63030#Coverage Criteria",
+     "got_top3": [
+      "ACME-29881#Coverage Criteria#0",
+      "ACME-63030#Exclusions#0",
+      "ACME-27447#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan back surgery required documents for authorization",
+     "want": "ACME-63030#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-97110#Coding#0",
+      "ACME-72148#Coding#0"
+     ]
+    },
+    {
+     "query": "when will Acme Health Plan approve a rehab exercises",
+     "want": "ACME-97110#Coverage Criteria",
+     "got_top3": [
+      "ACME-97110#Documentation Requirements#0",
+      "ACME-97110#Overview#0",
+      "ACME-97110#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Acme Health Plan physical therapy required documents for authorization",
+     "want": "ACME-97110#Documentation Requirements",
+     "got_top3": [
+      "ACME-29881#Documentation Requirements#0",
+      "ACME-73721#Documentation Requirements#0",
+      "ACME-72141#Documentation Requirements#0"
+     ]
+    },
+    {
+     "query": "when will Northwind Mutual approve a lower back MRI",
+     "want": "NWM-72148#Coverage Criteria",
+     "got_top3": [
+      "NWM-73721#Documentation Requirements#0",
+      "NWM-73721#Overview#0",
+      "NWM-73721#Coverage Criteria#0"
+     ]
+    },
+    {
+     "query": "Northwind Mutual MRI of the low back required documents for authorization",
+     "want": "NWM-72148#Documentation Requirements",
+     "got_top3": [
+      "NWM-72148#Coding#0",
+      "NWM-73721#Documentation Requirements#0",
+      "NWM-73721#Overview#0"
+     ]
+    },
+    {
+     "query": "is pre-approval needed for 73721 with Northwind Mutual",
+     "want": "NWM-73721#Coding",
+     "got_top3": [
+      "NWM-73721#Overview#0",
+      "NWM-93306#Overview#0",
+      "NWM-95810#Overview#0"
+     ]
+    }
+   ]
+  }
+ }
+}
