@@ -8,6 +8,25 @@ All data is **synthetic**: 90 generated scanned referrals, 3 fictional payers an
 
 ---
 
+## The Fax Desk (web app)
+
+```bash
+uvicorn server:app --port 8000      # then open http://localhost:8000
+```
+
+A paper-and-ink workspace built for the job it automates:
+
+- **Inbox.** 90 synthetic faxes with scan-quality bars and dev/test tags, or drop in your own PDF.
+- **Live run.** The agent streams each stage over Server-Sent Events: *scan → read → repair → policy → criteria → route*. A scan line sweeps the page during OCR, and extracted fields are highlighted on the fax itself from Tesseract word boxes. Hover a field to find it on the page.
+- **Repairs as corrections.** OCR fixes show as ~~`CVH91$594284`~~ → `CVH915594284`, with validator issues as chips (critical ones force human review).
+- **Evidence you can audit.** Each policy criterion shows the verbatim quote from the clinical note, highlighted in the note. The UI flags quotes that don't appear verbatim, and decisions that cite evidence but still mark a criterion missing.
+- **A rubber stamp** lands on the fax with the verdict: *Ready to submit*, *Docs missing · C2*, *No PA needed* or *Human review*.
+- **Answer key.** A toggle compares every field and decision with the ground truth and labels the outcome as correct, a safe catch, or an unsafe error.
+- **Lab.** Eval results with 95% CI dot-and-whisker charts, McNemar p-values against the rules baseline, and the retrieval and extraction tables.
+- **Engines.** *Rules* (offline, free), *Hybrid* (regex extraction + LLM criteria) or *LLM*, with any model whose key is set.
+
+Built with FastAPI (streaming endpoint, `server.py`) and a dependency-free HTML/CSS/JS frontend (`web/`). There is no build step. The original Streamlit demo (`app.py`) still works.
+
 ## Architecture
 
 ```
@@ -42,6 +61,7 @@ All data is **synthetic**: 90 generated scanned referrals, 3 fictional payers an
 | `pa_agent/agent.py` | The workflow, two decision engines (rules and LLM), and the human-review routing. |
 | `pa_agent/llm.py` | Provider layer: Groq (gpt-oss-120b, gpt-oss-20b, Qwen3.8-27B; JSON mode → Pydantic validation → one repair retry) or Claude (native structured outputs). Token, cost and latency accounting per call. |
 | `evals/` | Metrics, three eval suites, threshold tuning on the dev split only, and a run log that flags regressions. |
+| `server.py`, `web/` | The Fax Desk: FastAPI + SSE backend and a no-build HTML/CSS/JS frontend. |
 | `app.py` | Streamlit demo with a run view and an eval dashboard. |
 
 ## Quickstart
@@ -167,4 +187,4 @@ The extractor runs at `reasoning_effort: low` and the decider at `medium` (gpt-o
 
 ## Built with
 
-Python, Groq (gpt-oss, Qwen) and Anthropic SDKs (schema-validated structured outputs via Pydantic), Tesseract, PyMuPDF, rank-bm25, sentence-transformers (`bge-small-en-v1.5`, `ms-marco-MiniLM` cross-encoder) and Streamlit. Developed with Claude Code as a coding agent.
+Python, Groq (gpt-oss, Qwen) and Anthropic SDKs (schema-validated structured outputs via Pydantic), Tesseract, PyMuPDF, rank-bm25, sentence-transformers (`bge-small-en-v1.5`, `ms-marco-MiniLM` cross-encoder), FastAPI with Server-Sent Events, vanilla HTML/CSS/JS, and Streamlit. Developed with Claude Code as a coding agent.

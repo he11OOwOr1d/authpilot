@@ -46,3 +46,13 @@ def pdf_as_image_blocks(pdf_path: str | Path) -> list[dict]:
         blocks.append({"type": "image", "source": {"type": "base64", "media_type": "image/png",
                                                    "data": base64.b64encode(buf.getvalue()).decode()}})
     return blocks
+
+
+@lru_cache(maxsize=512)
+def ocr_words(pdf_path: str) -> tuple[tuple[str, float, float, float, float], ...]:
+    """Word boxes on page 1 as (text, x, y, w, h) in fractions of the page size, for UI highlighting."""
+    img = _preprocess(page_images(pdf_path, dpi=300)[0])
+    d = pytesseract.image_to_data(img, config="--psm 4", output_type=pytesseract.Output.DICT)
+    W, H = img.size
+    return tuple((t, d["left"][i] / W, d["top"][i] / H, d["width"][i] / W, d["height"][i] / H)
+                 for i, t in enumerate(d["text"]) if t.strip())

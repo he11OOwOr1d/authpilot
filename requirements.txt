@@ -11,3 +11,6 @@ numpy
 pandas
 streamlit
 groq>=1.0
+fastapi
+uvicorn[standard]
+python-multipart

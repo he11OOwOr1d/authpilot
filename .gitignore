@@ -3,3 +3,4 @@ __pycache__/
 data/_upload.pdf
 .env
 .claude/
+data/uploads/

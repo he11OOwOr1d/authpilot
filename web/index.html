@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AuthPilot · the prior-auth fax desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='3' width='26' height='26' rx='5' fill='none' stroke='%23B83A2E' stroke-width='3'/><path d='M9 17l5 5 9-11' fill='none' stroke='%23B83A2E' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="3" y="3" width="26" height="26" rx="5"/><path d="M9 17l5 5 9-11"/></svg>
+      </span>
+      <span class="brand-name"><em>Auth</em>Pilot</span>
+      <span class="brand-sub">the prior-auth fax desk</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="desk" role="tab" aria-selected="true">Desk</button>
+      <button class="tab" data-view="lab" role="tab" aria-selected="false">Lab</button>
+      <button class="tab" data-view="about" role="tab" aria-selected="false">How it works</button>
+    </nav>
+    <div class="controls">
+      <div class="seg" id="engine" role="radiogroup" aria-label="Engine">
+        <button data-engine="rules" class="on" title="Regex extraction + keyword criteria matcher. Offline, free, instant.">Rules</button>
+        <button data-engine="hybrid" title="Regex extraction, LLM reads the policy and judges criteria.">Hybrid</button>
+        <button data-engine="llm" title="LLM extraction and LLM criteria judgement.">LLM</button>
+      </div>
+      <select id="model" aria-label="LLM model"></select>
+      <label class="toggle" title="Compare every output with the synthetic ground truth">
+        <input type="checkbox" id="answerKey" checked><span></span>Answer key
+      </label>
+    </div>
+  </header>
+
+  <!-- ============================ DESK ============================ -->
+  <main id="view-desk" class="view desk">
+    <aside class="inbox">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="application/pdf" hidden>
+        <span class="drop-icon" aria-hidden="true">⇪</span>
+        <span><strong>Drop a faxed referral</strong><br><small>PDF · or click to browse</small></span>
+      </label>
+      <div class="inbox-head">
+        <h2>Inbox <span id="inboxCount" class="muted"></span></h2>
+        <div class="chips" id="noiseFilter">
+          <button class="chip on" data-noise="all">all</button>
+          <button class="chip" data-noise="clean">clean</button>
+          <button class="chip" data-noise="light">light</button>
+          <button class="chip" data-noise="heavy">heavy</button>
+        </div>
+      </div>
+      <ul class="fax-list" id="faxList"></ul>
+    </aside>
+
+    <section class="paper-zone">
+      <div class="paper-actions">
+        <div class="doc-title"><span id="docId" class="mono">—</span><span id="docMeta" class="muted"></span></div>
+        <button class="run" id="runBtn"><span class="run-dot"></span>Run agent <kbd>R</kbd></button>
+      </div>
+      <div class="sheet-wrap">
+        <div class="sheet" id="sheet">
+          <div class="fax-strip mono" id="faxStrip">FAX · AWAITING TRANSMISSION</div>
+          <div class="page" id="page">
+            <img id="pageImg" alt="Referral page as received">
+            <div class="overlay" id="overlay"></div>
+            <div class="scanline" id="scanline"></div>
+            <div class="stamp" id="stamp" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+      <p class="hint muted" id="pageHint">Hover a field on the right to find it on the page.</p>
+    </section>
+
+    <section class="trail" id="trail" aria-live="polite">
+      <div class="trail-empty" id="trailEmpty">
+        <div class="empty-art" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <h3>Six steps from fax to decision</h3>
+        <p>Pick a referral and press <strong>Run agent</strong>. Each step appears here as the agent finishes it: scan, read, repair, policy, criteria, route.</p>
+      </div>
+      <ol class="steps" id="steps" hidden></ol>
+    </section>
+  </main>
+
+  <!-- ============================ LAB ============================ -->
+  <main id="view-lab" class="view lab" hidden>
+    <div class="lab-inner">
+      <header class="lab-head">
+        <p class="eyebrow mono">Lab notebook · <span id="labRun"></span></p>
+        <h1>Does it work, and how sure are we?</h1>
+        <p class="lede">45 held-out referrals, never used for tuning. Every rate carries a 95% Wilson interval; every comparison is an exact paired McNemar test against the rules baseline on the same documents.</p>
+      </header>
+      <div class="tiles" id="tiles"></div>
+      <div class="charts">
+        <figure class="chart-card" id="chartTask"></figure>
+        <figure class="chart-card" id="chartUnsafe"></figure>
+      </div>
+      <div class="lab-grid">
+        <section class="card">
+          <h3>Retrieval · 144 queries over 36 policies</h3>
+          <p class="muted small">Chunking mattered more than the search algorithm. Rows are chunking / search mode.</p>
+          <div id="retTable"></div>
+        </section>
+        <section class="card">
+          <h3>Extraction · 90 scanned referrals</h3>
+          <p class="muted small">Format-aware repair (NPI Luhn check, ID and ICD-10 patterns) at zero LLM cost.</p>
+          <div id="extTable"></div>
+        </section>
+      </div>
+      <section class="card caveat">
+        <h3>Read before trusting the numbers</h3>
+        <ul>
+          <li><strong>n = 45.</strong> One referral moves a rate by 2.2 points. Rules → LLM is significant; the ranking between the three LLMs is not.</li>
+          <li><strong>Synthetic faxes are easier than real ones.</strong> One page, typed, simulated noise, 3 payers, 12 procedures. Treat scores as an upper bound.</li>
+          <li><strong>Free-tier noise.</strong> A few LLM calls hit rate limits and were routed to humans; latency mostly measures back-off.</li>
+        </ul>
+      </section>
+    </div>
+    <div class="tooltip" id="tip" role="tooltip" hidden></div>
+  </main>
+
+  <!-- ============================ ABOUT ============================ -->
+  <main id="view-about" class="view about" hidden>
+    <div class="about-inner">
+      <p class="eyebrow mono">How it works</p>
+      <h1>A front-office task, done by an agent that knows when to stop.</h1>
+      <p class="lede">Prior authorization means reading a faxed referral, finding the insurer's policy for the procedure, and checking the clinical note against every criterion. AuthPilot does all of it, quotes its evidence, and hands the case to a human whenever it can't prove it's right.</p>
+      <ol class="flow">
+        <li><span class="mono">01</span><h4>Scan</h4><p>Tesseract OCR on a 300 dpi render, with median filtering and autocontrast for fax noise.</p></li>
+        <li><span class="mono">02</span><h4>Read</h4><p>Regex extractor or an LLM (Groq gpt-oss / Qwen, or Claude) returning schema-validated JSON.</p></li>
+        <li><span class="mono">03</span><h4>Repair</h4><p>Fix OCR confusions only when the result fits a known format: member ID pattern, NPI Luhn check digit, ICD-10 shape, payer ↔ ID prefix.</p></li>
+        <li><span class="mono">04</span><h4>Policy</h4><p>Exact (payer, CPT) lookup first; hybrid BM25 + dense search with cross-encoder re-ranking as the fallback.</p></li>
+        <li><span class="mono">05</span><h4>Criteria</h4><p>Each numbered criterion checked against the note, with a verbatim quote as evidence. Durations are payer-specific.</p></li>
+        <li><span class="mono">06</span><h4>Route</h4><p>Auto-complete only when nothing critical is in doubt. Otherwise: a human, with the reasons attached.</p></li>
+      </ol>
+      <p class="muted small">All referrals, payers and policies are synthetic. No patient data is used anywhere. Source: <a href="https://github.com/he11OOwOr1d/authpilot" target="_blank" rel="noopener">github.com/he11OOwOr1d/authpilot</a></p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

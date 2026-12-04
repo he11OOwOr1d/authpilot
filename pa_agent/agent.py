@@ -11,7 +11,7 @@ from __future__ import annotations
 import re
 import time
 from dataclasses import dataclass, field
-from typing import Literal
+from typing import Iterator, Literal
 
 from pydantic import BaseModel, Field
 
@@ -159,14 +159,16 @@ def decide_llm(ref: Referral, chunks: list[Chunk], model: str | None = None) -> 
 
 # ------------------------------------------------------------------ end-to-end
 
-def process(pdf_path: str, extractor: str = "rules", decider: str = "rules", model: str | None = None,
-            repair: bool = True, use_filter: bool = True, matcher: str = "keyword",
-            policy_lookup: str = "search") -> Result:
+def iter_process(pdf_path: str, extractor: str = "rules", decider: str = "rules", model: str | None = None,
+                 repair: bool = True, use_filter: bool = True, matcher: str = "keyword",
+                 policy_lookup: str = "search") -> Iterator[dict]:
+    """The agent as a stream of stage events (used by the web UI). The last event is {"stage": "done", "result": Result}."""
     stats = CallStats(model=model or "none")
     tm: dict[str, float] = {}
     t = time.perf_counter()
     text = ocr_pdf(str(pdf_path))
     tm["ocr"] = time.perf_counter() - t
+    yield {"stage": "ocr", "text": text, "seconds": tm["ocr"]}
 
     t = time.perf_counter()
     ref: Referral | None
@@ -176,15 +178,19 @@ def process(pdf_path: str, extractor: str = "rules", decider: str = "rules", mod
         ref = ref or Referral()
     else:
         ref = extract_rules(text)
+    raw = ref
+    yield {"stage": "extract", "raw": raw, "seconds": time.perf_counter() - t, "llm_errors": list(stats.errors)}
     if repair:
         ref, issues = validate_and_repair(ref)
     else:
         _, issues = validate_and_repair(ref)
     tm["extract"] = time.perf_counter() - t
+    yield {"stage": "repair", "raw": raw, "referral": ref, "issues": issues}
 
     t = time.perf_counter()
     pid, chunks = find_policy(ref, use_filter=use_filter, lookup=policy_lookup)
     tm["retrieve"] = time.perf_counter() - t
+    yield {"stage": "policy", "policy_id": pid, "chunks": chunks, "seconds": tm["retrieve"]}
 
     reasons = sorted(set(issues) & CRITICAL_ISSUES)
     if pid and ref.cpt_code and not pid.endswith(ref.cpt_code):
@@ -201,5 +207,12 @@ def process(pdf_path: str, extractor: str = "rules", decider: str = "rules", mod
         else:
             decision = decide_rules(ref, chunks, matcher=matcher)
     tm["decide"] = time.perf_counter() - t
+    yield {"stage": "decide", "decision": decision, "seconds": tm["decide"]}
     status = "NEEDS_HUMAN_REVIEW" if reasons or decision is None else "AUTO_COMPLETE"
-    return Result(ref, issues, pid, chunks, decision, status, reasons, stats, tm, text)
+    yield {"stage": "done", "result": Result(ref, issues, pid, chunks, decision, status, reasons, stats, tm, text)}
+
+
+def process(pdf_path: str, **kwargs) -> Result:
+    for ev in iter_process(pdf_path, **kwargs):
+        pass
+    return ev["result"]
