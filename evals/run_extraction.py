@@ -14,7 +14,7 @@ from pathlib import Path
 from evals.metrics import doc_exact, field_scores
 from evals.runlog import save_run
 from pa_agent.extract import FIELDS, extract_llm, extract_rules, validate_and_repair
-from pa_agent.llm import CallStats, llm_available
+from pa_agent.llm import CallStats, available_models, llm_available
 from pa_agent.ocr import ocr_pdf
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +33,7 @@ def run(methods: list[str], models: list[str], limit: int | None = None) -> dict
     for m in methods:
         if m.startswith("llm"):
             if not llm_available():
-                print(f"skip {m}: no ANTHROPIC_API_KEY")
+                print(f"skip {m}: no ANTHROPIC_API_KEY / GROQ_API_KEY")
                 continue
             configs += [(m, model) for model in models]
         else:
@@ -52,7 +52,7 @@ def run(methods: list[str], models: list[str], limit: int | None = None) -> dict
             return extract_rules(text), None
 
         t0 = time.time()
-        with ThreadPoolExecutor(6 if model else 1) as ex:
+        with ThreadPoolExecutor((6 if model.startswith("claude") else 2) if model else 1) as ex:
             outs = list(ex.map(one, texts))
         for r, st in outs:
             if st:
@@ -98,7 +98,7 @@ def run(methods: list[str], models: list[str], limit: int | None = None) -> dict
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--methods", default="rules,rules_repair,llm,llm_repair")
-    ap.add_argument("--models", default="claude-opus-5-5,claude-sonnet-5-5,claude-haiku-5-5")
+    ap.add_argument("--models", default=",".join(available_models()))
     ap.add_argument("--limit", type=int)
     ap.add_argument("--tag", default="")
     a = ap.parse_args()

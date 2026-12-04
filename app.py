@@ -8,15 +8,15 @@ import pandas as pd
 import streamlit as st
 
 from pa_agent.agent import process
-from pa_agent.llm import llm_available
+from pa_agent.llm import available_models, llm_available
 from pa_agent.ocr import page_images
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data" / "referrals"
 RUNS = ROOT / "evals" / "runs"
 
-st.set_page_config(page_title="PriorAuth Copilot", layout="wide")
-st.title("PriorAuth Copilot")
+st.set_page_config(page_title="AuthPilot", layout="wide")
+st.title("AuthPilot: prior-authorization copilot")
 st.caption("Faxed referral → OCR → field extraction → payer-policy RAG → criteria check → submit or route to a human. "
            "All data is synthetic (no PHI).")
 
@@ -31,9 +31,9 @@ with tab_run:
     can_llm = llm_available()
     extractor = c2.radio("Extractor", ["llm", "rules"] if can_llm else ["rules"])
     decider = c2.radio("Decider", ["llm", "rules"] if can_llm else ["rules"])
-    model = c3.selectbox("Claude model", ["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"], disabled=not can_llm)
+    model = c3.selectbox("LLM", available_models() or ["(no key)"], disabled=not can_llm)
     if not can_llm:
-        c3.info("Set ANTHROPIC_API_KEY to enable the Claude extractor and decider.")
+        c3.info("Set GROQ_API_KEY or ANTHROPIC_API_KEY (env or .env) to enable the LLM extractor and decider.")
 
     if up is not None:
         path = ROOT / "data" / "_upload.pdf"
@@ -69,7 +69,7 @@ with tab_run:
         if gold:
             right.markdown(f"**Ground truth:** `{gold['decision']}` missing `{gold['missing']}`")
         if r.stats and r.stats.calls:
-            right.caption(f"{r.stats.calls} Claude calls · {r.stats.input_tokens}+{r.stats.output_tokens} tokens · "
+            right.caption(f"{r.stats.calls} LLM calls · {r.stats.input_tokens}+{r.stats.output_tokens} tokens · "
                           f"${r.stats.cost_usd:.4f}")
         right.caption("Timings (s): " + ", ".join(f"{k} {v:.2f}" for k, v in r.timings.items()))
         with st.expander("Retrieved policy"):

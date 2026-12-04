@@ -15,7 +15,7 @@ from pathlib import Path
 
 from evals.runlog import save_run
 from pa_agent.agent import process, retriever
-from pa_agent.llm import CallStats, llm_available
+from pa_agent.llm import CallStats, available_models, llm_available
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "referrals"
@@ -36,7 +36,7 @@ def evaluate(cfg_name: str, cfg: dict, labels: list[dict], model: str | None) ->
     def one(l):
         return process(str(DATA / f"{l['doc_id']}.pdf"), model=model, **cfg)
 
-    with ThreadPoolExecutor(6 if "llm" in cfg_name else 1) as ex:
+    with ThreadPoolExecutor((6 if (model or "").startswith("claude") else 2) if "llm" in cfg_name else 1) as ex:
         results = list(ex.map(one, labels))
 
     stats = CallStats(model=model or "none")
@@ -83,8 +83,8 @@ def run(configs: list[str], models: list[str], limit: int | None, split: str = "
     res = {}
     for c in configs:
         uses_llm = "llm" in c
-        if uses_llm and not llm_available():
-            print(f"skip {c}: no ANTHROPIC_API_KEY")
+        if uses_llm and not llm_available(models[0] if models else None):
+            print(f"skip {c}: no ANTHROPIC_API_KEY / GROQ_API_KEY")
             continue
         for model in (models if uses_llm else [None]):
             name = c + (f"[{model}]" if model else "")
@@ -100,7 +100,7 @@ def run(configs: list[str], models: list[str], limit: int | None, split: str = "
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--configs", default="rules/rules-norepair,rules/rules,rules/rules+key,rules/embed+key,rules/llm,llm/llm")
-    ap.add_argument("--models", default="claude-opus-5-5,claude-sonnet-5-5,claude-haiku-5-5")
+    ap.add_argument("--models", default=",".join(available_models()))
     ap.add_argument("--limit", type=int)
     ap.add_argument("--split", default="test", choices=["all", "dev", "test"])
     ap.add_argument("--tag", default="")

@@ -10,3 +10,4 @@ sentence-transformers
 numpy
 pandas
 streamlit
+groq>=1.0
