@@ -103,6 +103,17 @@ def _match_scores(ctext: str, sents: list[str], matcher: str) -> list[float]:
     return [len(ct & set(tokenize(s))) / max(1, min(len(ct), len(set(tokenize(s))))) for s in sents]
 
 
+def parse_criteria(crit_txt: str) -> list[tuple[str, str]]:
+    """Split a Coverage Criteria section into [(id, text)] on its (C1)/(R1) markers.
+    Criterion text may itself contain parentheses, e.g. '(physical therapy and NSAIDs)'."""
+    parts = re.split(r"\(([CR]\d)\)", crit_txt)
+    out = []
+    for cid, text in zip(parts[1::2], parts[2::2]):
+        text = re.split(r"\s*Alternatively,", text)[0].strip()
+        out.append((cid, text))
+    return out
+
+
 def decide_rules(ref: Referral, chunks: list[Chunk], matcher: str = "keyword", thr: float | None = None) -> Decision:
     """Offline baseline: parse '(Cn) text' from the criteria section, match each criterion to note sentences
     by keyword overlap or embedding similarity; duration criteria use a regex on 'N weeks'."""
@@ -110,7 +121,7 @@ def decide_rules(ref: Referral, chunks: list[Chunk], matcher: str = "keyword", t
     text = {c.section: c.raw for c in chunks}
     pa_required = "Prior authorization required: No" not in text.get("Coding", "")
     crit_txt = text.get("Coverage Criteria", "")
-    items = re.findall(r"\(([CR]\d)\)\s*([^()]+?)(?=\s*\([CR]\d\)|\s*Alternatively|$)", crit_txt)
+    items = parse_criteria(crit_txt)
     sents = _sentences(ref.clinical_note or "")
     checks = []
     for cid, ctext in items:

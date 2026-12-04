@@ -20,7 +20,7 @@ from fastapi.responses import FileResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
 from evals.stats import mcnemar_exact, outcomes, wilson
-from pa_agent.agent import iter_process, retriever
+from pa_agent.agent import iter_process, parse_criteria, retriever
 from pa_agent.kb import PAYERS, PROCEDURES
 from pa_agent.llm import available_models, llm_available
 from pa_agent.ocr import ocr_words, page_images
@@ -87,8 +87,7 @@ async def upload(file: UploadFile = File(...)):
 
 def _criteria_text(chunks) -> dict[str, str]:
     txt = next((c.raw for c in chunks if c.section == "Coverage Criteria"), "")
-    return {cid: t.strip().rstrip(".") + "." for cid, t in
-            re.findall(r"\(([CR]\d)\)\s*([^()]+?)(?=\s*\([CR]\d\)|\s*Alternatively|$)", txt)}
+    return {cid: t.rstrip(".") + "." for cid, t in parse_criteria(txt)}
 
 
 def _sse(obj: dict) -> str:

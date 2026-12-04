@@ -8,24 +8,21 @@ All data is **synthetic**: 90 generated scanned referrals, 3 fictional payers an
 
 ---
 
-## The Fax Desk (web app)
+## Web app
 
 ```bash
 uvicorn server:app --port 8000      # then open http://localhost:8000
 ```
 
-A paper-and-ink workspace built for the job it automates:
+Pick a sample referral (or upload a PDF), choose the rules engine or an AI model, and press **Check referral**. The answer comes first, in plain language:
 
-- **Inbox.** 90 synthetic faxes with scan-quality bars and dev/test tags, or drop in your own PDF.
-- **Live run.** The agent streams each stage over Server-Sent Events: *scan → read → repair → policy → criteria → route*. A scan line sweeps the page during OCR, and extracted fields are highlighted on the fax itself from Tesseract word boxes. Hover a field to find it on the page.
-- **Repairs as corrections.** OCR fixes show as ~~`CVH91$594284`~~ → `CVH915594284`, with validator issues as chips (critical ones force human review).
-- **Evidence you can audit.** Each policy criterion shows the verbatim quote from the clinical note, highlighted in the note. The UI flags quotes that don't appear verbatim, and decisions that cite evidence but still mark a criterion missing.
-- **A rubber stamp** lands on the fax with the verdict: *Ready to submit*, *Docs missing · C2*, *No PA needed* or *Human review*.
-- **Answer key.** A toggle compares every field and decision with the ground truth and labels the outcome as correct, a safe catch, or an unsafe error.
-- **Lab.** Eval results with 95% CI dot-and-whisker charts, McNemar p-values against the rules baseline, and the retrieval and extraction tables.
-- **Engines.** *Rules* (offline, free), *Hybrid* (regex extraction + LLM criteria) or *LLM*, with any model whose key is set.
+- **Ready to submit**, **Missing documentation** (and what to ask the clinic for), **No prior authorization needed**, or **Needs a person to review** (with the reasons).
+- **Insurer's requirements** as a checklist. Each one is marked documented or missing, with the quote from the doctor's note that supports it. The UI flags quotes that don't appear word-for-word in the note, and verdicts that contradict their own evidence.
+- **Details read from the fax**, showing each scanning correction ("corrected from ~~CVH91$594284~~"). The fax image sits beside it with those details highlighted.
+- For the sample referrals, the **correct answer** and whether AuthPilot got it right, wrong, or safely handed it to a person.
+- A **How well it works** page with the evaluation results and their confidence intervals.
 
-Built with FastAPI (streaming endpoint, `server.py`) and a dependency-free HTML/CSS/JS frontend (`web/`). There is no build step. The original Streamlit demo (`app.py`) still works.
+FastAPI streams each pipeline stage to the page (`server.py`). The frontend is plain HTML, CSS and JS with no build step (`web/`).
 
 ## Architecture
 
@@ -61,7 +58,7 @@ Built with FastAPI (streaming endpoint, `server.py`) and a dependency-free HTML/
 | `pa_agent/agent.py` | The workflow, two decision engines (rules and LLM), and the human-review routing. |
 | `pa_agent/llm.py` | Provider layer: Groq (gpt-oss-120b, gpt-oss-20b, Qwen3.8-27B; JSON mode → Pydantic validation → one repair retry) or Claude (native structured outputs). Token, cost and latency accounting per call. |
 | `evals/` | Metrics, three eval suites, threshold tuning on the dev split only, and a run log that flags regressions. |
-| `server.py`, `web/` | The Fax Desk: FastAPI + SSE backend and a no-build HTML/CSS/JS frontend. |
+| `server.py`, `web/` | Web app: FastAPI streaming backend and a no-build HTML/CSS/JS frontend. |
 | `app.py` | Streamlit demo with a run view and an eval dashboard. |
 
 ## Quickstart
@@ -118,13 +115,15 @@ Counts out of 45, with 95% Wilson intervals. p = exact McNemar test against "reg
 
 | Extractor / decider | Task completion | p | Decision acc | Human review | **Unsafe errors** | p |
 |---|---|---|---|---|---|---|
-| regex, no repair / keyword | 16 = 0.36 [0.23, 0.50] | 0.016 | 0.78 | 0.20 | 20 = 0.44 [0.31, 0.59] | 0.016 |
-| regex + repair / keyword | 23 = 0.51 [0.37, 0.65] | – | 0.78 | 0.20 | 13 = 0.29 [0.18, 0.43] | – |
-| regex + repair / embedding matcher | 0.49 | | 0.58 | 0.20 | 0.31 | |
-| regex + repair / **LLM** (3 models) | 30–31 = 0.67–0.69 | 0.08–0.14 | 0.82–0.84 | 0.24–0.29 | 2–4 = 0.04–0.09 | 0.007–0.035 |
-| **LLM + repair / LLM** (3 models) | **35–40 = 0.78–0.89** | **≤ 0.012** | 0.87–0.93 | 0.02–0.11 | **2–5 = 0.04–0.11** | 0.007–0.057 |
+| regex, no repair / keyword | 16 = 0.36 [0.23, 0.50] | 0.031 | 0.82 | 0.20 | 20 = 0.44 [0.31, 0.59] | 0.031 |
+| regex + repair / keyword | 22 = 0.49 [0.35, 0.63] | – | 0.82 | 0.20 | 14 = 0.31 [0.20, 0.46] | – |
+| regex + repair / embedding matcher | 27 = 0.60 [0.45, 0.73] | 0.23 | 0.76 | 0.20 | 9 = 0.20 [0.11, 0.34] | 0.23 |
+| regex + repair / **LLM** (3 models) | 30–31 = 0.67–0.69 | 0.012–0.057 | 0.82–0.84 | 0.24–0.29 | 2–4 = 0.04–0.09 | **≤ 0.002** |
+| **LLM + repair / LLM** (3 models) | **35–40 = 0.78–0.89** | **≤ 0.003** | 0.87–0.93 | 0.02–0.11 | **2–5 = 0.04–0.11** | **≤ 0.012** |
 
-What the data supports: the **LLM decider significantly cuts unsafe errors** (29% → 4–9%, p < 0.04 for every model). The **full LLM pipeline significantly raises task completion** (0.51 → 0.78–0.89, p ≤ 0.012 for every model). Correct policy lookup rises from 0.84 to 0.98 because the LLM reads the two-column layout that defeats the regex extractor. The decider alone did not significantly change task completion (p 0.08–0.14), because it can't fix extraction errors.
+What the data supports: the **LLM decider significantly cuts unsafe errors** (31% → 4–9%, p ≤ 0.002 for every model). The **full LLM pipeline significantly raises task completion** (0.49 → 0.78–0.89, p ≤ 0.003 for every model) and cuts unsafe errors too (p ≤ 0.012). Correct policy lookup rises from 0.84 to 0.98 because the LLM reads the two-column layout that defeats the regex extractor. The decider alone raises task completion less (0.67–0.69, p 0.012–0.057), because it can't fix extraction errors.
+
+*Correction (Dec 4).* An earlier version of these tables used a rules baseline whose criteria parser silently skipped any criterion containing parentheses, in 27 of 36 policies (see #8 below). The rules rows above were re-run with the fix. The LLM rows are unchanged because the LLM decider reads the full policy text.
 
 ---
 
@@ -137,19 +136,22 @@ With plain section chunks, MRR was 0.035. The right *policy* still came first 83
 BM25 does well on code queries ("CPT 72148", MRR 0.75) and badly on plain-language queries (0.33). Dense retrieval is the reverse (0.05 against 0.68). Equal-weight RRF averaged the two and lost to both (MRR 0.40). Adding a cross-encoder reranker over the fused top 30 recovered both query types (0.72 and 0.73). The lesson: hybrid retrieval needs reranking or query-type-aware weighting, not just fusion.
 
 **3. Constraining OCR repair with known formats is a cheap, large win.**
-OCR on heavy scans confuses `S`/`5`, `$`/`S`, `O`/`0` and `,`/`.` (`CVH91$594284`, `MS4.12`, `G40,909`). Repairs are only accepted when they match a known format: member ID = 3 letters followed by 9 digits, NPI must pass its Luhn check digit, ICD-10 must match its pattern. That raised member-ID F1 from 0.69 to 0.94, whole-document exact match from 0.12 to 0.37, and cut unsafe errors from 44% to 29%, all at zero cost.
+OCR on heavy scans confuses `S`/`5`, `$`/`S`, `O`/`0` and `,`/`.` (`CVH91$594284`, `MS4.12`, `G40,909`). Repairs are only accepted when they match a known format: member ID = 3 letters followed by 9 digits, NPI must pass its Luhn check digit, ICD-10 must match its pattern. That raised member-ID F1 from 0.69 to 0.94, whole-document exact match from 0.12 to 0.37, and cut unsafe errors from 44% to 31%, all at zero cost.
 
-**4. A negative result: the threshold tuned on dev did not transfer.**
-The embedding matcher for criteria reached F1 0.95 on the dev split's *clean* notes, but decision accuracy *dropped* from 0.78 to 0.58 on the test split. The cause is a mismatch between tuning data and real input: in production the matcher sees *OCR'd* notes with broken sentence boundaries and the other column of the form mixed in. Next step: tune on OCR output, not on the generator's clean text.
+**4. The embedding matcher: a mixed result, and a retracted one.**
+The embedding matcher for criteria (threshold tuned on dev, F1 0.95 on clean notes) completes more cases than keyword matching (0.60 vs 0.49) with fewer unsafe errors (20% vs 31%), but its decision accuracy is lower (0.76 vs 0.82), and neither gap is significant (p = 0.23). An earlier version of this README called it a clear negative result (accuracy 0.78 → 0.58). That finding was produced by the parser bug in #8, so it was retracted.
 
 **5. Where the rule baseline's errors were.**
-On regex + keyword, most errors that are completed automatically come from *criteria judgement*, not extraction: 12 cases of MEETS→MISSING, 6 of MISSING→MEETS and 11 with the wrong missing set. Payer-specific duration thresholds are the hardest case. The same "5 weeks of PT" note passes Northwind (4 weeks) but fails Acme (6 weeks). The LLM decider reads the retrieved policy, quotes evidence for each criterion, and is told to compare durations exactly. It removed every MISSING→MEETS error (the dangerous direction: telling a clinic a case is ready when it isn't), and MEETS→MISSING fell from 3 to 1–2. The two-column layout (layout 2) defeats the regex extractor completely, with 0 of 24 documents exactly right. LLM extraction fixes that, which is why policy lookup jumps to 0.98 in the LLM/LLM configs.
+On regex + keyword, most errors that are completed automatically come from *criteria judgement*, not extraction: 4 cases of MEETS→MISSING, 1 of MISSING→MEETS, 3 wrongly labelled "no PA needed", and 13 with the right label but the wrong set of missing criteria. Payer-specific duration thresholds are the hardest case. The same "5 weeks of PT" note passes Northwind (4 weeks) but fails Acme (6 weeks). The LLM decider reads the retrieved policy, quotes evidence for each criterion, and is told to compare durations exactly. It removed every MISSING→MEETS error (the dangerous direction: telling a clinic a case is ready when it isn't), and MEETS→MISSING fell from 4 to 1–2. The two-column layout (layout 2) defeats the regex extractor completely, with 0 of 24 documents exactly right. LLM extraction fixes that, which is why policy lookup jumps to 0.98 in the LLM/LLM configs.
 
 **6. The three models are statistically indistinguishable at n = 45, and that is the finding.**
 The point estimates suggest a trade-off. Qwen3.8-27B completed the most cases (40/45) and rarely asked for a human. gpt-oss-20b auto-completed fewer cases wrongly (2 vs 4). gpt-oss-120b was not ahead on any metric at 2× the cost of 20b. But every pairwise difference is a handful of discordant documents (paired McNemar p = 0.06–1.0), and gpt-oss runs are not deterministic. Choosing a winner from this run would be over-reading noise. A decision would need about 300+ cases, repeated runs, and a cost weighting for "wrong auto-submit" against "human review". The harness supports all of that. Until then the defensible choice is the cheapest model (gpt-oss-20b), since nothing here shows the larger ones are better.
 
 **7. Free-tier constraints shaped the experiments.**
 Groq's free tier allows 200K tokens per model per day. The full end-to-end comparison (3 models × 2 configs × 45 cases) used it up, so the stand-alone LLM extraction eval (`run_extraction --methods llm_repair`) could not complete. Its rate-limited run was discarded rather than reported. The end-to-end policy-lookup accuracy (0.84 → 0.98) is the evidence for LLM extraction instead. A few decisions (2–4 per config) also failed on rate limits. The agent routed them to human review instead of guessing, which is the intended failure behaviour.
+
+**8. The UI found a bug the evals didn't.**
+Building the evidence checklist exposed that the rules baseline's criteria parser (a regex) skipped any criterion whose text contains parentheses, such as "conservative management (physical therapy and NSAIDs)". That affected 27 of 36 policies and often hid the duration rule entirely. The evals still produced plausible-looking numbers, so nothing looked wrong until the criteria were shown to a reader. After the fix (`parse_criteria`), the run log's regression check flagged the baseline change automatically (task completion 0.51 → 0.49). The rules rows were re-run and the LLM rows were unchanged. Lesson: aggregate metrics can hide a broken component, and a test that every policy parses into the expected criteria IDs now guards this.
 
 ## Model comparison: accuracy, cost, latency
 
@@ -160,7 +162,7 @@ Same 45 test referrals, LLM extraction + validate/repair + key lookup + LLM deci
 | gpt-oss-120b | 35 = 0.78 [0.64, 0.87] | 0.87 | 0.80 | 0.11 | 5 = 0.11 [0.05, 0.23] | $0.0009 | 23 s / 72 s |
 | gpt-oss-20b | 38 = 0.84 [0.71, 0.92] | 0.89 | 0.87 | 0.11 | 2 = 0.04 [0.01, 0.15] | **$0.0004** | 20 s / 85 s |
 | Qwen3.8-27B | 40 = 0.89 [0.77, 0.95] | 0.93 | 0.89 | 0.02 | 4 = 0.09 [0.04, 0.21] | n/a | 29 s / 75 s |
-| *rules baseline* | 0.51 | 0.78 | 0.58 | 0.20 | 0.29 | $0 | 0.1 s |
+| *rules baseline* | 0.49 | 0.82 | 0.53 | 0.20 | 0.31 | $0 | 0.1 s |
 
 The intervals overlap heavily, and no pairwise difference is significant (see failure analysis #6).
 
