@@ -8,6 +8,8 @@ Two decision engines: a keyword/rule baseline (offline) and Claude reading the r
 """
 from __future__ import annotations
 
+import importlib.util
+import os
 import re
 import time
 from dataclasses import dataclass, field
@@ -66,6 +68,15 @@ def retriever() -> Retriever:
     return _RETRIEVER
 
 
+def _search_mode() -> str:
+    """hybrid_rerank by default. Small hosts (no torch) set POLICY_SEARCH_MODE=bm25, and BM25 is also
+    used automatically when sentence-transformers isn't installed."""
+    mode = os.environ.get("POLICY_SEARCH_MODE", "hybrid_rerank")
+    if mode != "bm25" and importlib.util.find_spec("sentence_transformers") is None:
+        return "bm25"
+    return mode
+
+
 def find_policy(ref: Referral, use_filter: bool = True, lookup: str = "search") -> tuple[str | None, list[Chunk]]:
     """lookup='search': hybrid search (payer as metadata filter).
     lookup='key': exact (payer, CPT) key lookup when both are valid, search only as fallback."""
@@ -76,7 +87,7 @@ def find_policy(ref: Referral, use_filter: bool = True, lookup: str = "search") 
         if chunks:
             return pid, chunks
     q = f"{ref.payer_name or ''} prior authorization CPT {ref.cpt_code or ''} coverage criteria"
-    hits = retriever().search(q, mode="hybrid_rerank", k=5, payer_filter=payer_code if use_filter else None)
+    hits = retriever().search(q, mode=_search_mode(), k=5, payer_filter=payer_code if use_filter else None)
     if not hits:
         return None, []
     pid = hits[0].policy

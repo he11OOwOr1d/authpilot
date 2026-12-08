@@ -10,12 +10,16 @@ from __future__ import annotations
 import glob
 import io
 import json
+import os
 import re
+import threading
+import time
 import uuid
+from collections import defaultdict, deque
 from functools import lru_cache
 from pathlib import Path
 
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
@@ -32,6 +36,8 @@ UPLOADS.mkdir(parents=True, exist_ok=True)
 LABELS = {l["doc_id"]: l for l in json.loads((DATA / "labels.json").read_text())}
 
 app = FastAPI(title="AuthPilot")
+_up_hits: dict[str, deque] = defaultdict(deque)
+_up_lock = threading.Lock()
 
 
 def _pdf_path(doc: str) -> Path:
@@ -76,7 +82,15 @@ def gold(doc: str):
 
 
 @app.post("/api/upload")
-async def upload(file: UploadFile = File(...)):
+async def upload(request: Request, file: UploadFile = File(...)):
+    now = time.time()
+    with _up_lock:
+        q = _up_hits[_client_ip(request)]
+        while q and now - q[0] > 3600:
+            q.popleft()
+        if len(q) >= 20:
+            raise HTTPException(429, "upload limit reached (20 per hour)")
+        q.append(now)
     body = await file.read()
     if not body.startswith(b"%PDF") or len(body) > 10_000_000:
         raise HTTPException(400, "please upload a PDF under 10 MB")
@@ -94,12 +108,50 @@ def _sse(obj: dict) -> str:
     return f"data: {json.dumps(obj, default=str)}\n\n"
 
 
+# ------------------------------------------------------------------ public-demo guard for AI runs
+# The hosted demo spends the owner's free Groq quota (200K tokens/model/day), so AI runs are capped
+# per visitor and per model per day. Rules-only runs are free and never limited.
+AI_PER_IP_HOUR = int(os.environ.get("AI_RUNS_PER_IP_HOUR", "6"))
+AI_PER_MODEL_DAY = int(os.environ.get("AI_RUNS_PER_MODEL_DAY", "40"))
+_ip_hits: dict[str, deque] = defaultdict(deque)
+_model_day: dict[tuple[str, str], int] = defaultdict(int)
+_lock = threading.Lock()
+
+
+def _client_ip(req: Request) -> str:
+    fwd = req.headers.get("x-forwarded-for")
+    return fwd.split(",")[0].strip() if fwd else (req.client.host if req.client else "?")
+
+
+def _take_ai_slot(ip: str, model: str) -> str | None:
+    """Reserve one AI run; returns an error message if a limit is hit."""
+    now, today = time.time(), time.strftime("%Y-%m-%d", time.gmtime())
+    with _lock:
+        q = _ip_hits[ip]
+        while q and now - q[0] > 3600:
+            q.popleft()
+        if len(q) >= AI_PER_IP_HOUR:
+            return f"AI check limit reached ({AI_PER_IP_HOUR} per hour per visitor). Try 'Rules only', or come back later."
+        if _model_day[(today, model)] >= AI_PER_MODEL_DAY:
+            return "Today's free AI quota for this model is used up. Try another model or 'Rules only'."
+        q.append(now)
+        _model_day[(today, model)] += 1
+    return None
+
+
 @app.post("/api/run")
-def run(doc: str = Form(...), extractor: str = Form("rules"), decider: str = Form("rules"),
+def run(request: Request, doc: str = Form(...), extractor: str = Form("rules"), decider: str = Form("rules"),
         model: str | None = Form(None)):
     path = _pdf_path(doc)
-    if (extractor == "llm" or decider == "llm") and not llm_available(model):
-        raise HTTPException(400, "no LLM key configured")
+    if extractor not in ("rules", "llm") or decider not in ("rules", "llm"):
+        raise HTTPException(400, "unknown engine")
+    if extractor == "llm" or decider == "llm":
+        if model not in available_models():
+            raise HTTPException(400, "unknown model")
+        if not llm_available(model):
+            raise HTTPException(400, "no LLM key configured")
+        if msg := _take_ai_slot(_client_ip(request), model):
+            raise HTTPException(429, msg)
 
     def stream():
         try:

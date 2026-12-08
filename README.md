@@ -22,6 +22,12 @@ Pick a sample referral (or upload a PDF), choose the rules engine or an AI model
 - For the sample referrals, the **correct answer** and whether AuthPilot got it right, wrong, or safely handed it to a person.
 - A **How well it works** page with the evaluation results and their confidence intervals.
 
+### Deploy your own (free)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/he11OOwOr1d/authpilot)
+
+`render.yaml` + `Dockerfile` run the whole web app (Tesseract OCR, uploads, AI checks) on Render's free tier. Paste a Groq key as `GROQ_API_KEY` when asked; it lives only in Render's secret store. To fit 512 MB, the hosted build skips torch: the policy is found by exact (payer, CPT) key as usual, and the search fallback uses BM25 instead of dense + rerank. Because the demo spends the owner's free Groq quota, AI checks are capped per visitor (`AI_RUNS_PER_IP_HOUR`, default 6) and per model per day (`AI_RUNS_PER_MODEL_DAY`, default 40); rules-only checks are unlimited. Free instances sleep after 15 idle minutes, so the first visit takes about a minute.
+
 FastAPI streams each pipeline stage to the page (`server.py`). The frontend is plain HTML, CSS and JS with no build step (`web/`).
 
 ## Architecture

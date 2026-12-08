@@ -1,0 +1,14 @@
+# Render Blueprint: one free Docker web service. GROQ_API_KEY is asked for in the dashboard, never stored here.
+services:
+  - type: web
+    name: authpilot
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/meta
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: AI_RUNS_PER_IP_HOUR
+        value: "6"
+      - key: AI_RUNS_PER_MODEL_DAY
+        value: "40"

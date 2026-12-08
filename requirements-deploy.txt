@@ -1,0 +1,13 @@
+# Runtime deps for the hosted web app. No torch / sentence-transformers: the hosted app finds the policy
+# by exact (payer, CPT) key and falls back to BM25 search, which keeps it inside a 512 MB free instance.
+anthropic>=2.16
+pydantic>=2
+pymupdf
+pytesseract
+pillow
+rank_bm25
+numpy
+groq>=1.0
+fastapi
+uvicorn[standard]
+python-multipart
