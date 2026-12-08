@@ -1,5 +1,7 @@
 # AuthPilot: a prior-authorization copilot
 
+**Live demo:** https://authpilot-fled.onrender.com (free tier: the first visit after idle takes about a minute to wake up)
+
 An LLM agent (open-weight models on Groq, or Claude) that reads a **faxed referral**, extracts the patient, insurance and order details, looks up the **payer's prior-authorization policy** with RAG, checks each medical-necessity criterion against the clinical notes, and then either **completes the case automatically** or **routes it to a human**. It ships with an evaluation harness that measures every stage.
 
 > Prior authorization is one of the slowest steps in getting care. Today a front-office staff member reads the fax, finds the insurer's policy, and checks the notes against it by hand. This project automates that loop and measures how far it can be trusted.
